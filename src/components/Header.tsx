@@ -4,6 +4,7 @@ import gsap from "gsap";
 import { scrollToSection, scrollToTop } from "@/hooks/useLenis";
 import { services, scrollToService } from "@/components/Services";
 import LanguageToggle from "@/components/LanguageToggle";
+import { ScrollArea } from "@/components/ui/scroll-area";
 
 const Header = () => {
   const { t } = useTranslation();
@@ -202,106 +203,117 @@ const Header = () => {
         </div>
       </header>
 
-      {/* Mobile overlay */}
+      {/* Mobile overlay — fixed flex-col: scrollable nav container + pinned footer */}
       <div
         data-lenis-prevent
-        className={`fixed inset-0 z-30 bg-char overflow-y-auto px-8 pt-24 pb-12 transition-opacity duration-500 ${
+        className={`fixed inset-0 z-30 bg-char flex flex-col transition-opacity duration-500 ${
           menuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
         }`}
       >
-        <div className="flex flex-col items-start gap-6 min-h-full justify-center">
-          {/* WORK — collapsible accordion (matches desktop dropdown) */}
-          <div className="w-full">
-            <button
-              type="button"
-              onClick={() => setWorkOpen((o) => !o)}
-              aria-expanded={workOpen}
-              className="display text-bone text-5xl hover:text-rust transition-colors duration-300 text-left flex items-center gap-4"
-            >
-              <span>{t("nav.work")}</span>
-              <svg
-                width="22"
-                height="22"
-                viewBox="0 0 22 22"
-                fill="none"
-                className={`transition-transform duration-500 ${
-                  workOpen ? "rotate-180 text-rust" : "text-bone/50"
-                }`}
-                aria-hidden="true"
-              >
-                <path
-                  d="M4 8 L11 15 L18 8"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                />
-              </svg>
-            </button>
+        {/* Top spacer — aligns with the header bar above */}
+        <div className="shrink-0 h-20" aria-hidden="true" />
 
-            {/* Collapsible service list */}
-            <div
-              className={`overflow-hidden transition-[max-height,opacity,margin] duration-500 ease-out ${
-                workOpen
-                  ? "max-h-[640px] opacity-100 mt-5"
-                  : "max-h-0 opacity-0 mt-0"
-              }`}
-            >
-              <div className="border-l border-bone/20 pl-5 ml-1 space-y-3 py-1">
-                {services.map((s) => (
+        {/* ═════════ Nav links container (scrollable) ═════════ */}
+        <ScrollArea className="flex-1 min-h-0 w-full">
+          <div className="flex flex-col items-start gap-6 px-8 py-6">
+            {/* WORK — collapsible accordion */}
+            <div className="w-full">
+              <button
+                type="button"
+                onClick={() => setWorkOpen((o) => !o)}
+                aria-expanded={workOpen}
+                className="display text-bone text-5xl hover:text-rust transition-colors duration-300 text-left flex items-center gap-4"
+              >
+                <span>{t("nav.work")}</span>
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 22 22"
+                  fill="none"
+                  className={`transition-transform duration-500 ${
+                    workOpen ? "rotate-180 text-rust" : "text-bone/50"
+                  }`}
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M4 8 L11 15 L18 8"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </button>
+
+              {/* Collapsible service list */}
+              <div
+                className={`overflow-hidden transition-[max-height,opacity,margin] duration-500 ease-out ${
+                  workOpen
+                    ? "max-h-[640px] opacity-100 mt-5"
+                    : "max-h-0 opacity-0 mt-0"
+                }`}
+              >
+                <div className="border-l border-bone/20 pl-5 ml-1 space-y-3 py-1">
+                  {services.map((s) => (
+                    <button
+                      key={s.num}
+                      type="button"
+                      onClick={() => pickServiceMobile(s.num)}
+                      className="w-full flex items-baseline gap-4 text-left group/item py-1.5"
+                    >
+                      <span className="mono-small text-rust shrink-0 w-6">
+                        {s.num}
+                      </span>
+                      <span className="heading text-bone/80 group-hover/item:text-bone transition-colors duration-300 text-base tracking-tight flex-1">
+                        {t(`services.items.${s.id}.cleanTitle`)}
+                      </span>
+                      <span className="mono-small text-bone/30 group-hover/item:text-rust transition-all duration-300 group-hover/item:translate-x-1">
+                        →
+                      </span>
+                    </button>
+                  ))}
+
+                  {/* SEE ALL SERVICES */}
                   <button
-                    key={s.num}
                     type="button"
-                    onClick={() => pickServiceMobile(s.num)}
-                    className="w-full flex items-baseline gap-4 text-left group/item py-1.5"
+                    onClick={() => go("tjenester")}
+                    className="w-full flex items-center gap-4 text-left mt-4 pt-4 border-t border-bone/20 group/all"
                   >
-                    <span className="mono-small text-rust shrink-0 w-6">
-                      {s.num}
+                    <span className="w-6 h-px bg-rust" />
+                    <span className="mono-label text-rust uppercase tracking-widest2 flex-1">
+                      {t("nav.seeAllServices")}
                     </span>
-                    <span className="heading text-bone/80 group-hover/item:text-bone transition-colors duration-300 text-base tracking-tight flex-1">
-                      {t(`services.items.${s.id}.cleanTitle`)}
-                    </span>
-                    <span className="mono-small text-bone/30 group-hover/item:text-rust transition-all duration-300 group-hover/item:translate-x-1">
+                    <span className="mono-small text-rust group-hover/all:translate-x-1 transition-transform duration-300">
                       →
                     </span>
                   </button>
-                ))}
-
-                {/* SEE ALL SERVICES — mobile-only CTA at the bottom of the accordion */}
-                <button
-                  type="button"
-                  onClick={() => go("tjenester")}
-                  className="w-full flex items-center gap-4 text-left mt-4 pt-4 border-t border-bone/20 group/all"
-                >
-                  <span className="w-6 h-px bg-rust" />
-                  <span className="mono-label text-rust uppercase tracking-widest2 flex-1">
-                    {t("nav.seeAllServices")}
-                  </span>
-                  <span className="mono-small text-rust group-hover/all:translate-x-1 transition-transform duration-300">
-                    →
-                  </span>
-                </button>
+                </div>
               </div>
             </div>
+
+            {/* Other 3 nav items — flat */}
+            {mobileNavKeys.slice(1).map((item) => (
+              <button
+                key={item.id}
+                onClick={() => go(item.id)}
+                className="display text-bone text-5xl hover:text-rust transition-colors duration-300 text-left"
+              >
+                {t(item.key)}
+              </button>
+            ))}
           </div>
+        </ScrollArea>
 
-          {/* Other 3 nav items — flat */}
-          {mobileNavKeys.slice(1).map((item) => (
-            <button
-              key={item.id}
-              onClick={() => go(item.id)}
-              className="display text-bone text-5xl hover:text-rust transition-colors duration-300 text-left"
-            >
-              {t(item.key)}
-            </button>
-          ))}
-
-          <a href="tel:+4792042691" className="mt-6 mono-small text-bone/70">
-            ✦ 920 42 691
+        {/* ═════════ Footer container — pinned to bottom, never scrolls ═════════ */}
+        <div className="shrink-0 border-t border-bone/15 px-8 py-6 flex items-center justify-between gap-4">
+          <a
+            href="tel:+4792042691"
+            className="mono-small text-bone/80 hover:text-rust transition-colors duration-300 flex items-center gap-2"
+          >
+            <span className="text-rust">✦</span>
+            <span>920 42 691</span>
           </a>
-          <div className="mt-2">
-            <LanguageToggle size="md" />
-          </div>
+          <LanguageToggle size="md" />
         </div>
       </div>
     </>
