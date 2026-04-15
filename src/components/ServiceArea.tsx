@@ -202,7 +202,7 @@ const ServiceArea = () => {
               data-area-reveal
             >
               <div className="mono-label text-rust mb-3">{t("area.whyLabel")}</div>
-              <p className="text-bone/95 text-sm md:text-lg leading-relaxed font-light">
+              <p className="text-bone/95 text-sm md:text-lg leading-relaxed font-medium">
                 {t("area.whyBody1")}
                 <span className="text-tannin">{t("area.whyBody2")}</span>
               </p>

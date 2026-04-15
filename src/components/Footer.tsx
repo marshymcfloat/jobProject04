@@ -59,7 +59,7 @@ const Footer = () => {
               />
               <span className="mono-label text-bone/60">{t("footer.brand")}</span>
             </div>
-            <p className="text-bone/60 text-base max-w-xs leading-relaxed font-light">
+            <p className="text-bone/60 text-base max-w-xs leading-relaxed font-medium">
               {t("footer.tagline")}
             </p>
           </div>

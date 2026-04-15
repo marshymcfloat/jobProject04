@@ -24,7 +24,8 @@
       "Bash(npm install *)",
       "Bash(playwright-cli mousewheel *)",
       "Bash(playwright-cli press *)",
-      "Bash(npm uninstall *)"
+      "Bash(npm uninstall *)",
+      "Read(//c/Users/LENOVO/.claude/projects/c--Programming-Nettsaga-t-mrer-fjellheim-as/memory\" 2>/dev/**)"
     ]
   }
 }

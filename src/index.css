@@ -50,7 +50,8 @@
     background: hsl(var(--char));
     color: hsl(var(--bone));
     font-family: "Inter", sans-serif;
-    font-weight: 400;
+    font-weight: 500;
+    font-size: 17px;
     overflow-x: hidden;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
@@ -104,14 +105,14 @@
   }
   .display-light {
     font-family: "Bricolage Grotesque", sans-serif;
-    font-weight: 300;
+    font-weight: 600;
     letter-spacing: -0.03em;
     line-height: 0.92;
     font-variation-settings: "wdth" 100, "opsz" 96;
   }
   .heading {
     font-family: "Bricolage Grotesque", sans-serif;
-    font-weight: 500;
+    font-weight: 600;
     letter-spacing: -0.02em;
     line-height: 1.0;
   }
@@ -119,20 +120,20 @@
   /* Mono — the gritty technical label */
   .mono {
     font-family: "Space Mono", monospace;
-    font-weight: 400;
+    font-weight: 700;
     letter-spacing: 0;
   }
   .mono-label {
     font-family: "Space Mono", monospace;
-    font-size: 0.7rem;
-    font-weight: 400;
-    letter-spacing: 0.08em;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
     text-transform: uppercase;
   }
   .mono-small {
     font-family: "Space Mono", monospace;
-    font-size: 0.75rem;
-    font-weight: 400;
+    font-size: 0.85rem;
+    font-weight: 700;
   }
 
   /* ─────────────────────────────────────────
@@ -257,6 +258,25 @@
   }
   .ticker-track:hover {
     animation-play-state: paused;
+  }
+  @keyframes ticker-slide {
+    0% {
+      transform: translate3d(0, 0, 0);
+    }
+    100% {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+  @media (min-width: 768px) {
+    .ticker-track {
+      animation: none;
+      justify-content: space-between;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ticker-track {
+      animation: none;
+    }
   }
 
   /* ─────────────────────────────────────────

@@ -91,39 +91,25 @@ const MapSection = () => {
           ref={frameRef}
           className="relative aspect-[16/11] sm:aspect-[16/10] md:aspect-[21/9] w-full group will-transform"
         >
-          {/* Corner frame brackets */}
-          <div className="absolute top-0 left-0 w-8 h-8 md:w-10 md:h-10 border-t-2 border-l-2 border-bone/45 z-10 pointer-events-none" />
-          <div className="absolute top-0 right-0 w-8 h-8 md:w-10 md:h-10 border-t-2 border-r-2 border-bone/45 z-10 pointer-events-none" />
-          <div className="absolute bottom-0 left-0 w-8 h-8 md:w-10 md:h-10 border-b-2 border-l-2 border-bone/45 z-10 pointer-events-none" />
-          <div className="absolute bottom-0 right-0 w-8 h-8 md:w-10 md:h-10 border-b-2 border-r-2 border-bone/45 z-10 pointer-events-none" />
+          {/* Corner frame brackets — desktop only */}
+          <div className="hidden md:block absolute top-0 left-0 w-8 h-8 md:w-10 md:h-10 border-t-2 border-l-2 border-bone/45 z-10 pointer-events-none" />
+          <div className="hidden md:block absolute top-0 right-0 w-8 h-8 md:w-10 md:h-10 border-t-2 border-r-2 border-bone/45 z-10 pointer-events-none" />
+          <div className="hidden md:block absolute bottom-0 left-0 w-8 h-8 md:w-10 md:h-10 border-b-2 border-l-2 border-bone/45 z-10 pointer-events-none" />
+          <div className="hidden md:block absolute bottom-0 right-0 w-8 h-8 md:w-10 md:h-10 border-b-2 border-r-2 border-bone/45 z-10 pointer-events-none" />
 
-          {/* Top meta — floating over the map */}
-
-          <div className="absolute top-4 right-4 md:top-5 md:right-5 z-10 mono-small text-bone/65 pointer-events-none bg-char/70 backdrop-blur-sm px-2.5 py-1">
+          {/* Top meta — floating over the map (desktop only) */}
+          <div className="hidden md:block absolute top-4 right-4 md:top-5 md:right-5 z-10 mono-small text-bone/65 pointer-events-none bg-char/70 backdrop-blur-sm px-2.5 py-1">
             {t("map.coords")}
           </div>
 
-          {/* Bottom meta — workshop pin label */}
-          <div className="absolute bottom-4 left-4 md:bottom-5 md:left-5 z-10 mono-label text-bone pointer-events-none bg-char/80 backdrop-blur-sm border-l-2 border-rust px-3 py-2">
+          {/* Bottom meta — workshop pin label (desktop only) */}
+          <div className="hidden md:block absolute bottom-4 left-4 md:bottom-5 md:left-5 z-10 mono-label text-bone pointer-events-none bg-char/80 backdrop-blur-sm border-l-2 border-rust px-3 py-2">
             {t("map.workshopPin")}
           </div>
 
-          {/* Iframe — grayscale filter matches RAW MATTER palette, hover reveals full color */}
           <iframe
             src={MAP_SRC}
-            className="absolute inset-0 w-full h-full border-0 transition-[filter] duration-700 ease-out"
-            style={{
-              filter:
-                "grayscale(100%) contrast(1.15) brightness(0.85) saturate(0.8)",
-            }}
-            onMouseEnter={(e) => {
-              (e.currentTarget as HTMLIFrameElement).style.filter =
-                "grayscale(0%) contrast(1) brightness(1) saturate(1)";
-            }}
-            onMouseLeave={(e) => {
-              (e.currentTarget as HTMLIFrameElement).style.filter =
-                "grayscale(100%) contrast(1.15) brightness(0.85) saturate(0.8)";
-            }}
+            className="absolute inset-0 w-full h-full border-0"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
             allowFullScreen

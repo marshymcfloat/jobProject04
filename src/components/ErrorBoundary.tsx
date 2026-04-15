@@ -59,7 +59,7 @@ export default class ErrorBoundary extends Component<Props, State> {
             <br />
             <span className="text-tannin">Something broke.</span>
           </h1>
-          <p className="text-bone/80 text-base md:text-lg font-light leading-relaxed mb-10">
+          <p className="text-bone/80 text-base md:text-lg font-medium leading-relaxed mb-10">
             Prøv å laste siden på nytt, eller ring oss direkte på{" "}
             <a
               href="tel:+4792042691"

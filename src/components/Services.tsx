@@ -203,7 +203,7 @@ const Services = () => {
                     >
                       {title}
                     </h3>
-                    <p className="mt-4 text-bone/75 text-sm leading-relaxed font-light line-clamp-2 max-w-[26rem]">
+                    <p className="mt-4 text-bone/75 text-sm leading-relaxed font-medium line-clamp-2 max-w-[26rem]">
                       {body}
                     </p>
                   </div>
@@ -230,7 +230,7 @@ const Services = () => {
                       >
                         {title}
                       </h3>
-                      <p className="text-bone/70 text-lg leading-relaxed max-w-md font-light mb-12">
+                      <p className="text-bone/70 text-lg leading-relaxed max-w-md font-medium mb-12">
                         {body}
                       </p>
                     </div>

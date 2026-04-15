@@ -125,7 +125,10 @@ const About = () => {
                     <h3
                       className="beat-word display text-bone will-transform leading-none"
                       style={{
-                        fontSize: "clamp(4rem, 22vw, 8rem)",
+                        fontSize:
+                          b.id === "time"
+                            ? "clamp(2.75rem, 14vw, 5rem)"
+                            : "clamp(4rem, 22vw, 8rem)",
                         letterSpacing: "-0.06em",
                         lineHeight: 0.82,
                         fontVariationSettings: '"wdth" 110, "opsz" 96',
@@ -138,7 +141,7 @@ const About = () => {
                     {lines.map((line, j) => (
                       <p
                         key={j}
-                        className="beat-line text-bone/85 text-sm leading-snug font-light flex gap-2.5"
+                        className="beat-line text-bone/85 text-sm leading-snug font-medium flex gap-2.5"
                       >
                         <span className="text-rust shrink-0 mt-0.5">·</span>
                         <span>{line}</span>
@@ -182,7 +185,10 @@ const About = () => {
                       <h3
                         className="beat-word display text-bone will-transform"
                         style={{
-                          fontSize: "clamp(4.5rem, 16vw, 16rem)",
+                          fontSize:
+                            b.id === "time"
+                              ? "clamp(3rem, 11vw, 11rem)"
+                              : "clamp(4.5rem, 16vw, 16rem)",
                           letterSpacing: "-0.06em",
                           lineHeight: 0.82,
                           fontVariationSettings: '"wdth" 110, "opsz" 96',
@@ -196,7 +202,7 @@ const About = () => {
                       {lines.map((line, j) => (
                         <p
                           key={j}
-                          className="beat-line text-bone/80 text-xl leading-snug font-light"
+                          className="beat-line text-bone/80 text-xl leading-snug font-medium"
                         >
                           {line}
                         </p>

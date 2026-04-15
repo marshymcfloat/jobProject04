@@ -195,7 +195,7 @@ const Hero = () => {
       <div className="hidden md:flex absolute bottom-28 left-0 right-0 z-20 px-6 md:px-10 lg:px-14 flex-row items-end justify-between gap-6">
         <div className="hero-meta-line max-w-sm">
           <div className="mono-label text-bone/60 mb-3">{t("hero.manifestLabel")}</div>
-          <p className="text-bone/80 text-base leading-relaxed font-light">
+          <p className="text-bone/80 text-base leading-relaxed font-medium">
             {t("hero.manifestBody")}
           </p>
         </div>
@@ -214,7 +214,7 @@ const Hero = () => {
       >
         <div
           className="ticker-track mono-small text-bone/80"
-          style={{ ["--ticker-dur" as string]: "48s" }}
+          style={{ ["--ticker-dur" as string]: "22s" }}
         >
           {[...Array(2)].map((_, dupeIdx) => (
             <div key={dupeIdx} className="flex shrink-0">

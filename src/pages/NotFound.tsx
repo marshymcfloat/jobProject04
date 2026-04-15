@@ -82,7 +82,7 @@ const NotFound = () => {
               <br />
               <span className="text-tannin">{t("notFound.headingLine2")}</span>
             </h1>
-            <p className="text-bone/80 text-base md:text-lg font-light leading-relaxed max-w-md mb-10">
+            <p className="text-bone/80 text-base md:text-lg font-medium leading-relaxed max-w-md mb-10">
               {t("notFound.body")}
             </p>
             <div className="flex items-center gap-4">
@@ -97,7 +97,7 @@ const NotFound = () => {
 
       {/* Bottom strip */}
       <div className="relative z-10 px-8 md:px-14 pb-10 md:pb-14 border-t border-bone/15 pt-6 flex flex-col sm:flex-row items-center sm:justify-between gap-3 mono-small text-bone/45">
-        <span>EST MMXXIV — MJØNDALEN</span>
+        <span>ETABLERT 2022 — MJØNDALEN</span>
         <a
           href="tel:+4792042691"
           className="hover:text-rust transition-colors duration-300"

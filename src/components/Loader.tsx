@@ -131,12 +131,12 @@ const Loader = ({ onComplete }: LoaderProps) => {
           {/* Desktop — 3-column wide justify-between */}
           <div className="hidden md:flex mono-small text-bone/60 items-center justify-between">
             <span>{t("loader.tomrerAs")}</span>
-            <span>N 59°45′ · E 10°00′</span>
+            <span>PAPYRUSVEIEN 26</span>
             <span>{t("loader.mjondalenNorge")}</span>
           </div>
           {/* Mobile — two short centered lines */}
           <div className="md:hidden flex flex-col items-center gap-1 mono-small text-bone/55 text-center">
-            <span>N 59°45′ · E 10°00′</span>
+            <span>PAPYRUSVEIEN 26</span>
             <span className="text-bone/40">
               {t("loader.tomrerAs")}
               <span className="text-bone/25 mx-2">·</span>

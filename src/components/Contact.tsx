@@ -204,7 +204,7 @@ const Contact = () => {
                 >
                   {t("contact.thankYouLine1")}<br />{t("contact.thankYouLine2")}
                 </h3>
-                <p className="text-bone/70 text-lg max-w-md font-light">
+                <p className="text-bone/70 text-lg max-w-md font-medium">
                   {t("contact.confirmBody")}
                 </p>
               </div>
@@ -227,7 +227,7 @@ const Contact = () => {
                     data-cursor-label={t("common.choose")}
                     aria-haspopup="listbox"
                     aria-expanded={subjectOpen}
-                    className={`w-full min-w-0 bg-transparent border-b-2 py-4 text-xl sm:text-2xl md:text-3xl font-light tracking-tight transition-colors duration-500 flex items-center justify-between text-left ${
+                    className={`w-full min-w-0 bg-transparent border-b-2 py-4 text-xl sm:text-2xl md:text-3xl font-medium tracking-tight transition-colors duration-500 flex items-center justify-between text-left ${
                       subjectOpen ? "border-rust" : "border-bone/25 hover:border-bone/50"
                     }`}
                   >
@@ -355,7 +355,7 @@ const Contact = () => {
                     value={form.name}
                     onChange={(e) => setForm({ ...form, name: e.target.value })}
                     placeholder={t("contact.fields.namePlaceholder")}
-                    className="w-full min-w-0 bg-transparent border-b-2 border-bone/25 focus:border-rust outline-none py-4 text-bone text-xl sm:text-2xl md:text-3xl font-light tracking-tight transition-colors duration-500 placeholder:text-bone/20 placeholder:uppercase placeholder:tracking-wide"
+                    className="w-full min-w-0 bg-transparent border-b-2 border-bone/25 focus:border-rust outline-none py-4 text-bone text-xl sm:text-2xl md:text-3xl font-medium tracking-tight transition-colors duration-500 placeholder:text-bone/20 placeholder:uppercase placeholder:tracking-wide"
                   />
                 </div>
                 <div className="contact-field will-transform">
@@ -369,7 +369,7 @@ const Contact = () => {
                     value={form.phone}
                     onChange={(e) => setForm({ ...form, phone: e.target.value })}
                     placeholder={t("contact.fields.phonePlaceholder")}
-                    className="w-full min-w-0 bg-transparent border-b-2 border-bone/25 focus:border-rust outline-none py-4 text-bone text-xl sm:text-2xl md:text-3xl font-light tracking-tight transition-colors duration-500 placeholder:text-bone/20 placeholder:uppercase placeholder:tracking-wide"
+                    className="w-full min-w-0 bg-transparent border-b-2 border-bone/25 focus:border-rust outline-none py-4 text-bone text-xl sm:text-2xl md:text-3xl font-medium tracking-tight transition-colors duration-500 placeholder:text-bone/20 placeholder:uppercase placeholder:tracking-wide"
                   />
                 </div>
                 <div className="contact-field will-transform">
@@ -382,7 +382,7 @@ const Contact = () => {
                     value={form.message}
                     onChange={(e) => setForm({ ...form, message: e.target.value })}
                     placeholder={t("contact.fields.descPlaceholder")}
-                    className="w-full min-w-0 bg-transparent border-b-2 border-bone/25 focus:border-rust outline-none py-4 text-bone text-lg sm:text-xl md:text-2xl font-light tracking-tight leading-snug transition-colors duration-500 resize-none placeholder:text-bone/20 placeholder:uppercase placeholder:tracking-wide"
+                    className="w-full min-w-0 bg-transparent border-b-2 border-bone/25 focus:border-rust outline-none py-4 text-bone text-lg sm:text-xl md:text-2xl font-medium tracking-tight leading-snug transition-colors duration-500 resize-none placeholder:text-bone/20 placeholder:uppercase placeholder:tracking-wide"
                   />
                 </div>
                 <div className="contact-field flex flex-col md:flex-row items-stretch md:items-center justify-between gap-5 md:gap-6 pt-4 will-transform">
