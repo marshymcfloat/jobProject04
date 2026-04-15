@@ -1,76 +1,104 @@
 import { useEffect, useRef } from "react";
+import { useTranslation } from "react-i18next";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const services = [
-  "Tømrerarbeid",
-  "Nybygg",
-  "Rehabilitering",
-  "Dører og vinduer",
-  "Isolasjon",
-  "Vedlikehold",
-];
-
-const Marquee = () => {
+const MarqueeStrip = () => {
+  const { t } = useTranslation();
   const sectionRef = useRef<HTMLDivElement>(null);
-  const trackRef = useRef<HTMLDivElement>(null);
+  const trackARef = useRef<HTMLDivElement>(null);
+  const trackBRef = useRef<HTMLDivElement>(null);
+
+  const items = t("marquee.items", { returnObjects: true }) as string[];
 
   useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (mq.matches) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced) return;
 
     const ctx = gsap.context(() => {
-      // Scroll-velocity reactive marquee speed
-      ScrollTrigger.create({
-        trigger: sectionRef.current,
-        start: "top bottom",
-        end: "bottom top",
-        onUpdate: (self) => {
-          const velocity = Math.abs(self.getVelocity());
-          const speedFactor = Math.min(velocity / 5000, 2);
-          if (trackRef.current) {
-            gsap.to(trackRef.current, {
-              animationDuration: `${30 / (1 + speedFactor)}s`,
-              duration: 0.3,
-            });
-          }
+      gsap.to(trackARef.current, {
+        xPercent: -50,
+        ease: "none",
+        scrollTrigger: {
+          trigger: sectionRef.current,
+          start: "top bottom",
+          end: "bottom top",
+          scrub: 1,
         },
       });
+      gsap.fromTo(
+        trackBRef.current,
+        { xPercent: -50 },
+        {
+          xPercent: 0,
+          ease: "none",
+          scrollTrigger: {
+            trigger: sectionRef.current,
+            start: "top bottom",
+            end: "bottom top",
+            scrub: 1,
+          },
+        }
+      );
     }, sectionRef);
 
     return () => ctx.revert();
   }, []);
 
-  const content = services.join(" · ") + " · ";
-  const repeated = content.repeat(4);
-
   return (
-    <div
+    <section
       ref={sectionRef}
-      className="py-6 md:py-8 overflow-hidden border-y border-charcoal/10"
-      style={{ backgroundColor: "hsl(var(--charcoal))" }}
+      className="relative bg-char grain py-20 md:py-32 border-y border-bone/10 overflow-hidden"
     >
-      <div
-        ref={trackRef}
-        className="flex whitespace-nowrap animate-marquee"
-      >
-        <span
-          className="display-heading text-offwhite/60 shrink-0"
-          style={{ fontSize: "clamp(1.2rem, 3vw, 2.5rem)" }}
-        >
-          {repeated}
-        </span>
-        <span
-          className="display-heading text-offwhite/60 shrink-0"
-          style={{ fontSize: "clamp(1.2rem, 3vw, 2.5rem)" }}
-        >
-          {repeated}
-        </span>
+      {/* Track A */}
+      <div className="will-transform overflow-hidden">
+        <div ref={trackARef} className="flex whitespace-nowrap">
+          {[...Array(2)].map((_, dup) => (
+            <div key={dup} className="flex shrink-0">
+              {items.map((s, i) => (
+                <span
+                  key={`${dup}-${i}`}
+                  className="display-light text-bone/95 shrink-0 pr-16 flex items-center gap-16"
+                  style={{
+                    fontSize: "clamp(4rem, 14vw, 14rem)",
+                    fontVariationSettings: '"wdth" 100, "opsz" 96',
+                    fontWeight: 300,
+                    letterSpacing: "-0.04em",
+                    lineHeight: 0.9,
+                  }}
+                >
+                  {s}
+                  <span className="text-rust" style={{ fontSize: "0.45em" }}>✦</span>
+                </span>
+              ))}
+            </div>
+          ))}
+        </div>
       </div>
-    </div>
+
+      {/* Track B */}
+      <div className="will-transform overflow-hidden mt-6 md:mt-10">
+        <div ref={trackBRef} className="flex whitespace-nowrap">
+          {[...Array(2)].map((_, dup) => (
+            <div key={dup} className="flex shrink-0">
+              {items.map((s, i) => (
+                <span
+                  key={`${dup}-${i}`}
+                  className="mono-small shrink-0 pr-10 text-bone/50 uppercase tracking-widest2 flex items-center gap-10"
+                >
+                  <span>0{i + 1}</span>
+                  <span>—</span>
+                  <span>{s}</span>
+                </span>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 };
 
-export default Marquee;
+export default MarqueeStrip;

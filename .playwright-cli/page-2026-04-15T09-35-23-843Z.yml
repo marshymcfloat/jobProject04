@@ -1,0 +1,34 @@
+- generic [ref=e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#main-content"
+  - main [ref=e4]:
+    - generic [ref=e5]:
+      - link "Tømrer Fjellheim" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "TF" [ref=e7]
+        - generic [ref=e8]:
+          - generic [ref=e9]: TØMRER
+          - generic [ref=e10]: FJELLHEIM / AS
+      - generic [ref=e11]:
+        - generic [ref=e12]: ROUTE / 404
+        - generic [ref=e13]: /nonexistent
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e19]: — ERROR / NOT FOUND
+        - generic [ref=e20]: "404"
+      - generic [ref=e21]:
+        - heading "This page does not exist." [level=1] [ref=e22]:
+          - text: This page
+          - text: does not exist.
+        - paragraph [ref=e23]: You've hit a route that doesn't exist. Head back to the home page, or call us directly if you're looking for something specific.
+        - link "Back to home →" [ref=e25] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e26]: Back to home
+          - generic [ref=e27]: →
+    - generic [ref=e28]:
+      - generic [ref=e29]: EST MMXXIV — MJØNDALEN
+      - link "✦ 920 42 691" [ref=e30] [cursor=pointer]:
+        - /url: tel:+4792042691

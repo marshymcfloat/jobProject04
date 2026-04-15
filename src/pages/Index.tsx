@@ -5,13 +5,20 @@ import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
 import Services from "@/components/Services";
 import About from "@/components/About";
+import Gallery from "@/components/Gallery";
 import ServiceArea from "@/components/ServiceArea";
 import Contact from "@/components/Contact";
+import MapSection from "@/components/MapSection";
 import Footer from "@/components/Footer";
 import CustomCursor from "@/components/CustomCursor";
+import { useLenis } from "@/hooks/useLenis";
+import { usePageSEO } from "@/hooks/usePageSEO";
 
 const Index = () => {
   const [loaded, setLoaded] = useState(false);
+
+  useLenis();
+  usePageSEO("seo.indexTitle", "seo.indexDesc");
 
   const handleLoaderComplete = useCallback(() => {
     setLoaded(true);
@@ -22,13 +29,15 @@ const Index = () => {
       <CustomCursor />
       {!loaded && <Loader onComplete={handleLoaderComplete} />}
       <Header />
-      <main>
+      <main id="main-content">
         <Hero />
         <Marquee />
         <Services />
         <About />
+        <Gallery />
         <ServiceArea />
         <Contact />
+        <MapSection />
       </main>
       <Footer />
     </>

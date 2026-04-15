@@ -1,81 +1,69 @@
 import { useEffect, useRef } from "react";
+import { useTranslation } from "react-i18next";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import aboutCraft from "@/assets/about-craft.jpg";
-import aboutStructure from "@/assets/about-structure.jpg";
+import logStack from "@/assets/log-stack.jpg";
+import toolsDark from "@/assets/tools-dark.jpg";
+import grainPortrait from "@/assets/grain-portrait.jpg";
 
 gsap.registerPlugin(ScrollTrigger);
 
+const beatsMeta = [
+  { id: "material", image: logStack },
+  { id: "tool", image: toolsDark },
+  { id: "time", image: grainPortrait },
+] as const;
+
 const About = () => {
+  const { t } = useTranslation();
   const sectionRef = useRef<HTMLElement>(null);
   const pinRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    if (mq.matches) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
     const ctx = gsap.context(() => {
-      const beats = gsap.utils.toArray<HTMLElement>(".about-beat");
+      if (reduced) return;
 
-      // Pin the section and scrub through beats
-      const tl = gsap.timeline({
+      gsap.set(".about-beat-0", { yPercent: 0 });
+      gsap.set(".about-beat-1", { yPercent: 100 });
+      gsap.set(".about-beat-2", { yPercent: 100 });
+      gsap.set(".about-beat .beat-img", { scale: 1.0 });
+
+      const master = gsap.timeline({
+        defaults: { ease: "power2.inOut" },
         scrollTrigger: {
           trigger: sectionRef.current,
           start: "top top",
-          end: `+=${beats.length * 100}%`,
-          scrub: 1,
-          pin: true,
+          end: "+=300%",
+          scrub: 1.2,
+          pin: pinRef.current,
           anticipatePin: 1,
+          invalidateOnRefresh: true,
         },
       });
 
-      beats.forEach((beat, i) => {
-        if (i === 0) return; // First beat visible by default
+      master
+        .to(".about-beat-0 .beat-img", { scale: 1.06, duration: 1.6, ease: "none" }, 0)
+        .to({}, { duration: 1.6 }, 0);
 
-        const content = beat.querySelectorAll(".beat-content");
-        const img = beat.querySelector(".beat-image");
+      master
+        .to(".about-beat-0", { yPercent: -100, duration: 1.5 })
+        .to(".about-beat-1", { yPercent: 0, duration: 1.5 }, "<");
 
-        tl.fromTo(
-          beat,
-          { opacity: 0, y: 60 },
-          { opacity: 1, y: 0, duration: 1, ease: "power3.out" }
-        );
+      const beat1Start = master.duration();
+      master
+        .to(".about-beat-1 .beat-img", { scale: 1.06, duration: 1.6, ease: "none" }, beat1Start)
+        .to({}, { duration: 1.6 }, beat1Start);
 
-        if (content.length) {
-          tl.from(content, {
-            y: 40,
-            opacity: 0,
-            stagger: 0.15,
-            duration: 0.8,
-            ease: "power3.out",
-          }, "<0.3");
-        }
+      master
+        .to(".about-beat-1", { yPercent: -100, duration: 1.5 })
+        .to(".about-beat-2", { yPercent: 0, duration: 1.5 }, "<");
 
-        if (img) {
-          tl.fromTo(
-            img,
-            { clipPath: "inset(100% 0 0 0)" },
-            { clipPath: "inset(0% 0 0 0)", duration: 1, ease: "expo.out" },
-            "<0.2"
-          );
-        }
-
-        // Hold
-        tl.to({}, { duration: 0.5 });
-
-        // Fade out before next (except last)
-        if (i < beats.length - 1) {
-          tl.to(beat, { opacity: 0, y: -30, duration: 0.5, ease: "power3.in" });
-        }
-      });
-
-      // Word scrub for values beat
-      const valueWords = gsap.utils.toArray<HTMLElement>(".value-word");
-      if (valueWords.length > 0) {
-        valueWords.forEach((word) => {
-          gsap.set(word, { opacity: 0.15 });
-        });
-      }
+      const beat2Start = master.duration();
+      master
+        .to(".about-beat-2 .beat-img", { scale: 1.06, duration: 1.6, ease: "none" }, beat2Start)
+        .to({}, { duration: 1.6 }, beat2Start);
     }, sectionRef);
 
     return () => ctx.revert();
@@ -85,113 +73,152 @@ const About = () => {
     <section
       ref={sectionRef}
       id="om-oss"
-      className="section-dark grain-overlay relative min-h-screen"
+      className="relative bg-char text-bone grain"
+      style={{ minHeight: "400vh" }}
     >
-      <div ref={pinRef} className="relative z-10 min-h-screen flex items-center">
-        <div className="max-w-[1400px] mx-auto px-6 md:px-10 w-full py-24">
-          {/* Beat 1 - Tømrerfaget */}
-          <div className="about-beat absolute inset-0 flex items-center px-6 md:px-10">
-            <div className="max-w-[1400px] mx-auto w-full grid md:grid-cols-12 gap-8 items-center">
-              <div className="md:col-span-6">
-                <span className="utility-text text-timber block mb-4 beat-content">
-                  Håndverket
-                </span>
-                <h2
-                  className="display-heading text-offwhite mb-6 beat-content"
-                  style={{ fontSize: "clamp(2rem, 6vw, 5rem)" }}
-                >
-                  Tømrerfaget har dype røtter
-                </h2>
-                <p className="text-offwhite/60 text-lg leading-relaxed max-w-md beat-content">
-                  Å bygge i tre er et av verdens eldste håndverk. Materialet lever,
-                  arbeider og holder — når det behandles med kunnskap og respekt.
-                </p>
-              </div>
-              <div className="md:col-span-5 md:col-start-8">
-                <div className="beat-image overflow-hidden" style={{ clipPath: "inset(0% 0 0 0)" }}>
+      <div ref={pinRef} className="relative h-[100svh] w-full overflow-hidden">
+        {beatsMeta.map((b, i) => {
+          const num = t(`about.beats.${b.id}.num`);
+          const label = t(`about.beats.${b.id}.label`);
+          const word = t(`about.beats.${b.id}.word`);
+          const lines = t(`about.beats.${b.id}.lines`, {
+            returnObjects: true,
+          }) as string[];
+
+          return (
+            <div
+              key={b.id}
+              className={`about-beat about-beat-${i} absolute inset-0`}
+            >
+              {/* MOBILE LAYOUT */}
+              <div className="md:hidden relative w-full h-full overflow-hidden">
+                <div className="beat-img absolute inset-0 will-transform">
                   <img
-                    src={aboutCraft}
-                    alt="Tømrerarbeid"
-                    className="w-full aspect-[4/5] object-cover"
+                    src={b.image}
+                    alt=""
+                    className="w-full h-full object-cover"
                     loading="lazy"
                   />
+                  <div className="absolute inset-0 bg-char/55" />
+                </div>
+
+                <div
+                  className="absolute inset-0 pointer-events-none"
+                  style={{
+                    background:
+                      "linear-gradient(180deg, hsl(var(--char) / 0.85) 0%, transparent 20%, transparent 32%, hsl(var(--char) / 0.55) 55%, hsl(var(--char) / 0.95) 100%)",
+                  }}
+                />
+
+                <div className="absolute top-6 left-0 right-0 px-6 flex items-start justify-between">
+                  <div className="flex items-center gap-2 mono-label text-rust">
+                    <span className="w-2 h-2 bg-rust" />
+                    <span>{num}</span>
+                    <span className="text-bone/50">/ {t("about.craftLabel")}</span>
+                  </div>
+                  <div className="mono-small text-bone/60">0{i + 1} / 03</div>
+                </div>
+
+                <div className="absolute bottom-0 left-0 right-0 px-6 pb-14 pt-20">
+                  <div className="beat-label mono-label text-rust mb-4">— {label}</div>
+                  <div className="overflow-hidden">
+                    <h3
+                      className="beat-word display text-bone will-transform leading-none"
+                      style={{
+                        fontSize: "clamp(4rem, 22vw, 8rem)",
+                        letterSpacing: "-0.06em",
+                        lineHeight: 0.82,
+                        fontVariationSettings: '"wdth" 110, "opsz" 96',
+                      }}
+                    >
+                      {word}
+                    </h3>
+                  </div>
+                  <div className="mt-5 space-y-1.5 max-w-md">
+                    {lines.map((line, j) => (
+                      <p
+                        key={j}
+                        className="beat-line text-bone/85 text-sm leading-snug font-light flex gap-2.5"
+                      >
+                        <span className="text-rust shrink-0 mt-0.5">·</span>
+                        <span>{line}</span>
+                      </p>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* DESKTOP LAYOUT */}
+              <div className="hidden md:grid grid-cols-12 gap-0 w-full h-full">
+                <div className="col-span-6 relative overflow-hidden bg-ink">
+                  <div className="beat-img absolute inset-0 will-transform">
+                    <img
+                      src={b.image}
+                      alt=""
+                      className="w-full h-full object-cover"
+                      loading="lazy"
+                    />
+                    <div className="absolute inset-0 bg-char/35 mix-blend-multiply" />
+                  </div>
+                  <div className="absolute top-12 left-12 mono-small text-bone/80 flex items-center gap-3">
+                    <span className="w-2 h-2 bg-rust" />
+                    <span>0{i + 1} / 03</span>
+                  </div>
+                  <div className="absolute bottom-12 left-12 mono-small text-bone/60 uppercase tracking-widest2">
+                    {label}
+                  </div>
+                </div>
+
+                <div className="col-span-6 relative bg-char flex flex-col justify-between px-10 lg:px-16 py-24">
+                  <div>
+                    <div className="beat-num mono-label text-rust mb-12">{num} / {t("about.craftLabel")}</div>
+                    <div className="beat-label mono-small text-bone/50 uppercase tracking-widest2 mb-6">
+                      — {label}
+                    </div>
+                  </div>
+
+                  <div className="my-auto py-10">
+                    <div className="overflow-hidden">
+                      <h3
+                        className="beat-word display text-bone will-transform"
+                        style={{
+                          fontSize: "clamp(4.5rem, 16vw, 16rem)",
+                          letterSpacing: "-0.06em",
+                          lineHeight: 0.82,
+                          fontVariationSettings: '"wdth" 110, "opsz" 96',
+                        }}
+                      >
+                        {word}
+                      </h3>
+                    </div>
+
+                    <div className="mt-14 space-y-3 max-w-md">
+                      {lines.map((line, j) => (
+                        <p
+                          key={j}
+                          className="beat-line text-bone/80 text-xl leading-snug font-light"
+                        >
+                          {line}
+                        </p>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="flex items-end justify-between mono-small text-bone/40">
+                    <span>— {label}</span>
+                    <span>0{i + 1} / 03</span>
+                  </div>
                 </div>
               </div>
             </div>
-          </div>
+          );
+        })}
 
-          {/* Beat 2 - Slik jobber vi */}
-          <div className="about-beat absolute inset-0 flex items-center px-6 md:px-10 opacity-0">
-            <div className="max-w-[1400px] mx-auto w-full grid md:grid-cols-12 gap-8 items-center">
-              <div className="md:col-span-5">
-                <div className="beat-image overflow-hidden">
-                  <img
-                    src={aboutStructure}
-                    alt="Byggeprosjekt"
-                    className="w-full aspect-[4/5] object-cover"
-                    loading="lazy"
-                  />
-                </div>
-              </div>
-              <div className="md:col-span-6 md:col-start-7">
-                <span className="utility-text text-timber block mb-4 beat-content">
-                  Slik jobber vi
-                </span>
-                <h2
-                  className="display-heading text-offwhite mb-6 beat-content"
-                  style={{ fontSize: "clamp(1.8rem, 5vw, 4rem)" }}
-                >
-                  Nybygg. Rehabilitering. Vedlikehold.
-                </h2>
-                <p className="text-offwhite/60 text-lg leading-relaxed max-w-md beat-content">
-                  Vi utfører praktisk byggearbeid på boliger og næringsbygg.
-                  Fra råbygg til ferdigstillelse, fra rehabilitering av eldre
-                  trekonstruksjoner til løpende vedlikehold.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          {/* Beat 3 - Det vi tror på (Values) */}
-          <div className="about-beat absolute inset-0 flex items-center justify-center px-6 md:px-10 opacity-0">
-            <div className="max-w-4xl mx-auto text-center">
-              <span className="utility-text text-timber block mb-8 beat-content">
-                Det vi tror på
-              </span>
-              <div
-                className="display-heading text-offwhite leading-tight beat-content"
-                style={{ fontSize: "clamp(1.8rem, 5vw, 4.5rem)" }}
-              >
-                <span className="value-word inline-block mx-1">Klar</span>{" "}
-                <span className="value-word inline-block mx-1">kommunikasjon.</span>
-                <br />
-                <span className="value-word inline-block mx-1">Solid</span>{" "}
-                <span className="value-word inline-block mx-1">håndverk.</span>
-                <br />
-                <span className="value-word inline-block mx-1">Rette</span>{" "}
-                <span className="value-word inline-block mx-1">løsninger.</span>
-              </div>
-            </div>
-          </div>
-
-          {/* Beat 4 - Geographic anchor */}
-          <div className="about-beat absolute inset-0 flex items-center justify-center px-6 md:px-10 opacity-0">
-            <div className="max-w-3xl mx-auto text-center">
-              <h2
-                className="display-heading text-offwhite mb-6 beat-content"
-                style={{ fontSize: "clamp(2rem, 7vw, 6rem)" }}
-              >
-                Mjøndalen.
-                <br />
-                Drammen.
-                <br />
-                <span className="text-warm-gray">Buskerud.</span>
-              </h2>
-              <p className="text-offwhite/50 text-lg beat-content">
-                Etablert 2022.
-              </p>
-            </div>
-          </div>
+        {/* Progress indicator */}
+        <div className="hidden md:flex absolute bottom-8 left-1/2 -translate-x-1/2 z-20 mono-small text-bone/50 items-center gap-4">
+          <span className="w-8 h-px bg-bone/30" />
+          <span>{t("about.scrollHint")}</span>
+          <span className="w-8 h-px bg-bone/30" />
         </div>
       </div>
     </section>

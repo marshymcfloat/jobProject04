@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "mcp__nettsaga__pexels_search",
+      "mcp__nettsaga__pexels_download",
+      "Bash(npx vite *)",
+      "Skill(playwright-cli)",
+      "Skill(playwright-cli:*)",
+      "Bash(playwright-cli open *)",
+      "Bash(playwright-cli console *)",
+      "Bash(playwright-cli resize *)",
+      "Bash(playwright-cli goto *)",
+      "Bash(playwright-cli eval *)",
+      "Bash(playwright-cli screenshot *)",
+      "Bash(playwright-cli close-all *)",
+      "Bash(playwright-cli snapshot *)",
+      "Bash(playwright-cli mousemove *)",
+      "Bash(playwright-cli mousedown *)",
+      "Bash(playwright-cli mouseup *)",
+      "mcp__nettsaga__list_assets",
+      "mcp__nettsaga__copy_assets",
+      "Bash(bun add *)",
+      "Bash(npm install *)",
+      "Bash(playwright-cli mousewheel *)",
+      "Bash(playwright-cli press *)",
+      "Bash(npm uninstall *)"
+    ]
+  }
+}

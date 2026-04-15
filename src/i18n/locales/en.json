@@ -1,0 +1,342 @@
+{
+  "common": {
+    "required": "REQUIRED",
+    "optional": "OPTIONAL",
+    "callWorkshop": "Call the workshop",
+    "call": "Call",
+    "send": "Send",
+    "choose": "Choose",
+    "open": "Open",
+    "top": "Top",
+    "contact": "Contact"
+  },
+  "nav": {
+    "toTop": "To top",
+    "menu": "Menu",
+    "direct": "Direct",
+    "work": "WORK",
+    "craft": "THE CRAFT",
+    "area": "AREA",
+    "contact": "CONTACT",
+    "workLabel": "01 / WORK",
+    "craftLabel": "02 / THE CRAFT",
+    "areaLabel": "03 / AREA",
+    "contactLabel": "04 / CONTACT",
+    "sixDisciplines": "— SIX DISCIPLINES",
+    "chooseDiscipline": "CHOOSE A DISCIPLINE",
+    "seeAllServices": "See all services"
+  },
+  "loader": {
+    "loading": "LOADING",
+    "tomrerAs": "TØMRER AS",
+    "mjondalenNorge": "MJØNDALEN — NORWAY",
+    "established": "ESTABLISHED MMXXIV"
+  },
+  "hero": {
+    "coords": "[ N 59°45′ · E 10°00′ ]",
+    "mjondalenNorge": "MJØNDALEN — NORWAY",
+    "established": "ESTABLISHED",
+    "year": "MMXXIV",
+    "sideLabel": "A RAW CRAFT",
+    "mobileEst": "EST MMXXIV · MJØNDALEN",
+    "callWorkshop": "Call the workshop",
+    "manifestLabel": "01 / MANIFESTO",
+    "manifestBody": "We build with timber the way it has always been built — with the hands, with the time, no shortcuts.",
+    "rullSakte": "Scroll slowly",
+    "ticker": {
+      "brand": "TØMRER FJELLHEIM",
+      "est": "EST · MMXXIV",
+      "location": "MJØNDALEN / NORWAY",
+      "org": "ORG · 929 468 090",
+      "coords": "N 59°45′ E 10°00′",
+      "tel": "TEL · +47 920 42 691"
+    }
+  },
+  "services": {
+    "sectionLabel": "§ 02 / WORK",
+    "subLabel": "SIX DISCIPLINES",
+    "headingLine1": "Six things we do —",
+    "headingLine2": "and do properly.",
+    "scrollHint": "SCROLL HORIZONTALLY",
+    "progress": "06 / 06 DISCIPLINES",
+    "items": {
+      "tomrerarbeid": {
+        "title": "CARPENTRY",
+        "cleanTitle": "CARPENTRY",
+        "tag": "THE CRAFT",
+        "body": "The classic carpentry trade — the way it's been done in Norway for centuries. We take the work seriously from the first cut.",
+        "lines": [
+          "Timber construction work",
+          "Interior and exterior joinery",
+          "Adjustments and repairs"
+        ]
+      },
+      "nybygg": {
+        "title": "NEW BUILDS",
+        "cleanTitle": "NEW BUILDS",
+        "tag": "FROM SCRATCH",
+        "body": "From foundation to weather-tight house. Framing, sheathing and exterior finishing — a shell that stands firm for 80 years.",
+        "lines": [
+          "Shell and timber framing",
+          "Weather-tight in every direction",
+          "Exterior finishing"
+        ]
+      },
+      "rehabilitering": {
+        "title": "REHAB\u00ADILITATION",
+        "cleanTitle": "REHABILITATION",
+        "tag": "CARE",
+        "body": "Older timber structures need different hands. We listen to the building first, replace what must be replaced, and leave the rest standing.",
+        "lines": [
+          "Restoration of older buildings",
+          "Replacement of damaged materials",
+          "Preservation of original character"
+        ]
+      },
+      "doerer-vinduer": {
+        "title": "DOORS &\u00A0WINDOWS",
+        "cleanTitle": "DOORS & WINDOWS",
+        "tag": "PRECISION",
+        "body": "Clean joints, no draft, no gaps. A door should close with a low click and stay that way for twenty years.",
+        "lines": [
+          "Door installation",
+          "Window replacement",
+          "Precise fit and finish"
+        ]
+      },
+      "isolasjon-kledning": {
+        "title": "INSULATION &\u00A0CLADDING",
+        "cleanTitle": "INSULATION & CLADDING",
+        "tag": "THE SHELL",
+        "body": "Insulation that lets the house breathe but keeps the warmth in. Cladding that holds up against weather and wind for decades.",
+        "lines": [
+          "Wall and floor insulation",
+          "Exterior cladding",
+          "Upgrading older walls"
+        ]
+      },
+      "vedlikehold": {
+        "title": "MAINTE\u00ADNANCE",
+        "cleanTitle": "MAINTENANCE",
+        "tag": "TIME",
+        "body": "Maintenance is the quiet part of the craft. A replacement here, a stain there. Done right, it's also the most important.",
+        "lines": [
+          "Small repairs in time",
+          "Replacement of worn parts",
+          "Annual inspections"
+        ]
+      },
+      "annet": {
+        "cleanTitle": "OTHER / ADVICE"
+      }
+    }
+  },
+  "marquee": {
+    "items": [
+      "CARPENTRY",
+      "NEW BUILDS",
+      "REHABILITATION",
+      "DOORS AND WINDOWS",
+      "INSULATION AND CLADDING",
+      "MAINTENANCE"
+    ]
+  },
+  "about": {
+    "craftLabel": "THE CRAFT",
+    "scrollHint": "SCROLL FOR THE MANIFESTO",
+    "beats": {
+      "material": {
+        "num": "§ 01",
+        "label": "THE MATERIAL",
+        "word": "WOOD",
+        "lines": [
+          "We pick the timber ourselves.",
+          "We sort it by how it will work.",
+          "A good house begins at the timber yard."
+        ]
+      },
+      "tool": {
+        "num": "§ 02",
+        "label": "THE TOOL",
+        "word": "HAND",
+        "lines": [
+          "Machines where they must.",
+          "Hands where they matter.",
+          "The finish is decided by the millimeter no one sees."
+        ]
+      },
+      "time": {
+        "num": "§ 03",
+        "label": "THE TIME",
+        "word": "TIME",
+        "lines": [
+          "We don't rush.",
+          "We finish it right, or we do it twice.",
+          "Time is the material we use most of."
+        ]
+      }
+    }
+  },
+  "area": {
+    "sectionLabel": "§ 04 / AREA",
+    "subLabel": "THREE PLACES",
+    "headingLine1": "We keep it tight.",
+    "headingLine2": "A short drive to the job.",
+    "places": {
+      "mjondalen": {
+        "name": "MJØNDALEN",
+        "note": "HOMESTEAD",
+        "dist": "00 km"
+      },
+      "drammen": {
+        "name": "DRAMMEN",
+        "note": "MAIN AREA",
+        "dist": "09 km"
+      },
+      "buskerud": {
+        "name": "BUSKERUD",
+        "note": "BY ARRANGEMENT",
+        "dist": "VAR."
+      }
+    },
+    "rangeLabel": "§ 04.1 / RANGE",
+    "rangeValue": "≤ 20 KM",
+    "rangeSub": "FROM THE WORKSHOP TO THE SITE",
+    "whyLabel": "— WHY",
+    "whyBody1": "The service area is tight on purpose. A short drive to the site means more time on the work, less time in the car — ",
+    "whyBody2": "and a better result in the end.",
+    "stats": {
+      "travelLabel": "TRAVEL",
+      "travelValue": "~20",
+      "responseLabel": "RESPONSE",
+      "responseValue": "24 H",
+      "estLabel": "ESTABLISHED",
+      "estValue": "'24"
+    },
+    "openHours": "MON—FRI / 07:00 — 16:00",
+    "inspection": "INSPECTION BY ARRANGEMENT",
+    "placesSlug": "DRAMMEN · MJØNDALEN · BUSKERUD",
+    "openShort": "OPEN MON—FRI / 07—16",
+    "bookInspection": "Book an inspection",
+    "radar": {
+      "figLabel": "FIG. 01 / RADIUS · KM",
+      "coords": "N 59°45′ · E 10°00′",
+      "workshopLabel": "WORKSHOP — MJØNDALEN",
+      "scale": "SCALE 1 : VARIABLE",
+      "buskerud": "BUSKERUD",
+      "buskerudZone": "OUTER ZONE",
+      "drammen": "DRAMMEN",
+      "drammenDist": "09 KM",
+      "mjondalen": "MJØNDALEN",
+      "workshopId": "WORKSHOP · 00"
+    }
+  },
+  "contact": {
+    "sectionLabel": "§ 05 / CONTACT",
+    "subLabel": "OPEN DOOR",
+    "headingLine1": "Call us. Write us.",
+    "headingLine2": "We always take the call.",
+    "directLine": "— DIRECT LINE / 24 / 7",
+    "pressToCall": "TAP TO CALL",
+    "orWrite": "/ OR WRITE A FEW LINES",
+    "received": "RECEIVED",
+    "thankYouLine1": "Thanks for",
+    "thankYouLine2": "your inquiry.",
+    "confirmBody": "We'll be in touch as soon as we're back from the site.",
+    "fields": {
+      "inquiryLabel": "01 / INQUIRY",
+      "inquiryPlaceholder": "CHOOSE JOB TYPE",
+      "nameLabel": "02 / NAME",
+      "namePlaceholder": "YOUR FULL NAME",
+      "phoneLabel": "03 / PHONE",
+      "phonePlaceholder": "+47 ___ __ ___",
+      "descLabel": "04 / DESCRIPTION",
+      "descPlaceholder": "WHAT CAN WE HELP WITH"
+    },
+    "weekdayNote": "— WE REPLY ON WEEKDAYS",
+    "send": "Send request",
+    "selectHeader": "— CHOOSE A DISCIPLINE",
+    "selectCount": "07 / TYPES",
+    "selectFooter": "TAP TO CHOOSE",
+    "workshopLabel": "— WORKSHOP",
+    "workshopAddr1": "Papyrusveien 26",
+    "workshopAddr2": "3050 Mjøndalen",
+    "hoursLabel": "— HOURS",
+    "hoursDay": "MON—FRI",
+    "hoursTime": "07:00 — 16:00",
+    "companyLabel": "— COMPANY",
+    "companyOrg": "ORG NO",
+    "companyOrgVal": "929 468 090",
+    "companyMva": "VAT REGISTERED",
+    "companyEst": "EST MMXXIV"
+  },
+  "gallery": {
+    "sectionLabel": "§ 03.5 / GALLERY",
+    "subLabel": "SELECTED WORK",
+    "headingLine1": "A few of the",
+    "headingLine2": "recent projects.",
+    "progress": "08 / 08 FRAMES",
+    "scrollHint": "TAP TO ENLARGE",
+    "captions": {
+      "interior": "Light-filled interior — timber windows",
+      "beams": "Ceiling beams in untreated pine",
+      "spiral": "Spiral staircase — hand-cut treads",
+      "stairsAbove": "Staircase — multi-level construction",
+      "framing": "Timber framing — shell stage",
+      "renovation": "Renovation — older dwelling",
+      "mountain": "Old timber house in the mountains",
+      "modern": "Modern timber-clad home"
+    },
+    "lightbox": {
+      "close": "Close",
+      "prev": "Previous",
+      "next": "Next",
+      "of": "of"
+    }
+  },
+  "map": {
+    "sectionLabel": "§ 06 / LOCATION",
+    "subLabel": "WORKSHOP",
+    "headingLine1": "Drop by —",
+    "headingLine2": "by arrangement.",
+    "figLabel": "FIG. 02 / MAP",
+    "coords": "N 59°45′ · E 10°00′",
+    "workshopPin": "WORKSHOP · PAPYRUSVEIEN 26",
+    "driveHere": "DRIVE HERE",
+    "openExternal": "Open in Google Maps"
+  },
+  "notFound": {
+    "code": "404",
+    "label": "— ERROR / NOT FOUND",
+    "headingLine1": "This page",
+    "headingLine2": "does not exist.",
+    "body": "You've hit a route that doesn't exist. Head back to the home page, or call us directly if you're looking for something specific.",
+    "backHome": "Back to home",
+    "coords": "ROUTE / 404"
+  },
+  "seo": {
+    "indexTitle": "Tømrer Fjellheim — Carpentry in Drammen and surroundings",
+    "indexDesc": "Tømrer Fjellheim AS — carpentry, new builds, rehabilitation and maintenance in Drammen and the surrounding area. Based in Mjøndalen. Call 920 42 691.",
+    "notFoundTitle": "404 — Page not found",
+    "notFoundDesc": "This page does not exist. Return to the home page."
+  },
+  "footer": {
+    "brand": "TØMRER / FJELLHEIM AS",
+    "tagline": "A carpentry workshop in Mjøndalen. We take on jobs in Drammen and the surrounding area. New builds, rehabilitation and maintenance.",
+    "visitLabel": "— VISIT",
+    "addr1": "Papyrusveien 26",
+    "addr2": "3050 Mjøndalen",
+    "country": "Norway",
+    "callLabel": "— CALL",
+    "hours": "MON-FRI 07-16",
+    "navLabel": "— NAVIGATE",
+    "links": {
+      "work": "Work",
+      "craft": "The Craft",
+      "area": "Area",
+      "contact": "Contact"
+    },
+    "rights": "© {{year}} TØMRER FJELLHEIM AS / ORG 929 468 090",
+    "estMjondalen": "EST MMXXIV — MJØNDALEN"
+  }
+}

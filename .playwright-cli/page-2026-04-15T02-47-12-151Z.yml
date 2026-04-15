@@ -1,0 +1,229 @@
+- generic [ref=e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - generic [ref=e4]:
+    - generic [ref=e5]: 木
+    - generic [ref=e6]:
+      - generic [ref=e7]: Tømrer
+      - generic [ref=e9]: Fjellheim
+  - banner [ref=e10]:
+    - generic [ref=e11]:
+      - button "Til toppen" [ref=e12] [cursor=pointer]:
+        - generic [ref=e13]: Tømrer
+        - generic [ref=e14]: Fjellheim
+      - navigation [ref=e15]:
+        - button "Arbeid" [ref=e16] [cursor=pointer]
+        - button "Håndverket" [ref=e17] [cursor=pointer]
+        - button "Kontakt" [ref=e18] [cursor=pointer]
+      - link "920 42 691" [ref=e20] [cursor=pointer]:
+        - /url: tel:+4792042691
+        - generic [ref=e22]: 920 42 691
+  - generic:
+    - button "Arbeid"
+    - button "Håndverket"
+    - button "Kontakt"
+    - link "920 42 691":
+      - /url: tel:+4792042691
+  - main [ref=e23]:
+    - generic [ref=e24]:
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - generic [ref=e31]: N 59°45′ · E 10°00′
+            - generic [ref=e32]: Mjøndalen — Norge
+          - generic [ref=e33]:
+            - generic [ref=e34]: Anno
+            - generic [ref=e35]: MMXXIV
+        - generic [ref=e36]:
+          - heading "Tømrer Fjellheim" [level=1] [ref=e37]:
+            - generic [ref=e39]: Tømrer
+            - generic [ref=e41]: Fjellheim
+          - generic [ref=e42]:
+            - paragraph [ref=e44]:
+              - text: Et stille håndverk.
+              - text: Tre, tid og tålmodighet —
+              - text: holdt sammen av omtanke.
+            - generic [ref=e45]:
+              - generic [ref=e46]: Oppdrag
+              - generic [ref=e47]: VI · arbeidsområder
+            - link "Ring" [ref=e49] [cursor=pointer]:
+              - /url: tel:+4792042691
+              - generic [ref=e51]: Ring
+      - generic [ref=e54]: Rull sakte
+    - generic [ref=e58]:
+      - generic [ref=e59]: Fire ord · 四つの言葉
+      - generic [ref=e61]:
+        - generic [ref=e62]: 木
+        - generic [ref=e63]: Tre
+    - generic [ref=e65]:
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e68]: arbeidsområder
+          - generic [ref=e69]: Seks faste disipliner
+        - heading "Seks ting vi gjør — og gjør sakte." [level=2] [ref=e71]
+      - generic [ref=e72]:
+        - article [ref=e73]:
+          - generic [ref=e76]: I
+          - generic [ref=e77]:
+            - heading "Tømrerarbeid" [level=3] [ref=e78]
+            - generic [ref=e79]: Konstruksjon · snekkerarbeid · reparasjoner
+            - paragraph [ref=e80]: Det tradisjonelle faget — innvendig og utvendig snekkerarbeid, tilpasninger, og den rolige reparasjonen som forlenger et byggs liv.
+          - generic [ref=e82]: 木
+        - article [ref=e83]:
+          - generic [ref=e86]: II
+          - generic [ref=e87]:
+            - heading "Nybygg" [level=3] [ref=e88]
+            - generic [ref=e89]: Råbygg · bindingsverk · utvendig ferdigstillelse
+            - paragraph [ref=e90]: Fra grunnmur til tett hus. Vi setter opp bindingsverk, tekker og ferdigstiller utvendig — et solid skall som tåler værmeldingen.
+          - generic [ref=e92]: 家
+        - article [ref=e93]:
+          - generic [ref=e96]: III
+          - generic [ref=e97]:
+            - heading "Rehabilitering" [level=3] [ref=e98]
+            - generic [ref=e99]: Restaurering · utskifting · varsomhet
+            - paragraph [ref=e100]: Eldre trekonstruksjoner krever andre hender. Vi lytter til bygget først, skifter det som må skiftes, og lar resten stå.
+          - generic [ref=e102]: 修
+        - article [ref=e103]:
+          - generic [ref=e106]: IV
+          - generic [ref=e107]:
+            - heading "Dører og vinduer" [level=3] [ref=e108]
+            - generic [ref=e109]: Montering · utskifting · finish
+            - paragraph [ref=e110]: Presis tilpasning, rene fuger, ingen drag. En dør skal stenge med et lavt klikk — og bli stående slik i tjue år.
+          - generic [ref=e112]: 門
+        - article [ref=e113]:
+          - generic [ref=e116]: V
+          - generic [ref=e117]:
+            - heading "Isolasjon og kledning" [level=3] [ref=e118]
+            - generic [ref=e119]: Vegg · utvendig kledning · oppgradering
+            - paragraph [ref=e120]: Oppgradering av eldre veggstrukturer, ny kledning, og isolasjon som lar huset puste men holder varmen inne.
+          - generic [ref=e122]: 壁
+        - article [ref=e123]:
+          - generic [ref=e126]: VI
+          - generic [ref=e127]:
+            - heading "Vedlikehold" [level=3] [ref=e128]
+            - generic [ref=e129]: Små inngrep · lang levetid
+            - paragraph [ref=e130]: Små reparasjoner i tide. Et skifte her, en lasur der. Vedlikehold er den stille delen av faget — og den viktigste.
+          - generic [ref=e132]: 守
+    - generic [ref=e137]:
+      - img
+      - generic [ref=e144]:
+        - generic [ref=e145]: Håndverket · 職人技
+        - heading "Et godt skjøtverk er usynlig — helt til du forstår hva du ser." [level=2] [ref=e146]:
+          - text: Et godt skjøtverk er usynlig —
+          - text: helt til du forstår hva du ser.
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic: Slik jobber vi
+              - paragraph:
+                - text: Vi lytter til bygget,
+                - text: vi lytter til treet,
+                - text: vi venter på riktig kutt.
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic: Arven · 遺産
+              - paragraph: Tømrerfaget er et av verdens eldste. Det holder fordi noen, for tusen år siden, bestemte seg for å gjøre det ordentlig.
+      - generic:
+        - generic:
+          - generic:
+            - generic: Og nå, her
+            - heading "Samme prinsipp. Samme tålmodighet. I Drammen, i dag." [level=3]:
+              - text: Samme prinsipp. Samme tålmodighet.
+              - text: I Drammen, i dag.
+            - generic:
+              - link "Begynn en samtale":
+                - /url: "#kontakt"
+                - generic: Begynn en samtale
+      - generic [ref=e149]: Rull for å se skjøten lukkes
+    - generic [ref=e152]:
+      - generic [ref=e153]:
+        - generic [ref=e154]:
+          - generic [ref=e155]: nedslagsfelt
+          - generic [ref=e156]: Hvor vi jobber
+        - heading "Et lite område, nøye passet på." [level=2] [ref=e158]
+      - generic [ref=e159]:
+        - generic [ref=e160]:
+          - generic [ref=e161]: I
+          - heading "Mjøndalen" [level=3] [ref=e163]
+          - generic [ref=e164]: hjemsted
+        - generic [ref=e165]:
+          - generic [ref=e166]: II
+          - heading "Drammen" [level=3] [ref=e168]
+          - generic [ref=e169]: hovedområde
+        - generic [ref=e170]:
+          - generic [ref=e171]: III
+          - heading "Buskerud" [level=3] [ref=e173]
+          - generic [ref=e174]: etter avtale
+      - paragraph [ref=e176]: Vi holder nedslagsfeltet stramt med vilje. Kort vei til bygget, kort vei tilbake til verkstedet — og tid nok til å gjøre hver ting ordentlig.
+    - generic [ref=e178]:
+      - generic [ref=e179]:
+        - generic [ref=e180]:
+          - generic [ref=e181]: åpen dør
+          - generic [ref=e182]: En rolig samtale
+        - heading "Skriv et brev. Vi svarer." [level=2] [ref=e184]:
+          - text: Skriv et brev.
+          - text: Vi svarer.
+      - generic [ref=e185]:
+        - generic [ref=e187]:
+          - generic [ref=e188]:
+            - generic [ref=e189]:
+              - generic [ref=e190]: Til
+              - generic [ref=e191]: Tømrer Fjellheim
+              - generic [ref=e192]: Mjøndalen
+            - generic [ref=e193]:
+              - generic [ref=e194]: Dato
+              - generic [ref=e195]: 15. april 2026
+          - generic [ref=e196]:
+            - paragraph [ref=e197]: Hei —
+            - generic [ref=e198]:
+              - generic [ref=e199]: Mitt navn er
+              - textbox "navnet ditt" [ref=e200]
+            - generic [ref=e201]:
+              - generic [ref=e202]: Jeg nås på
+              - textbox "+47 ___ __ ___" [ref=e203]
+            - generic [ref=e204]:
+              - generic [ref=e205]: Og jeg trenger hjelp med
+              - textbox "en kort beskrivelse av prosjektet …" [ref=e206]
+            - generic [ref=e207]:
+              - generic [ref=e208]: — Vennlig hilsen
+              - button "Send brev" [ref=e209] [cursor=pointer]:
+                - generic [ref=e211]: Send brev
+        - generic [ref=e212]:
+          - generic [ref=e213]:
+            - generic [ref=e214]: Telefon
+            - link "920 42 691" [ref=e215] [cursor=pointer]:
+              - /url: tel:+4792042691
+            - generic [ref=e216]: direkte linje
+          - generic [ref=e217]:
+            - generic [ref=e218]: Verkstedet
+            - paragraph [ref=e219]:
+              - text: Papyrusveien 26
+              - text: 3050 Mjøndalen
+          - generic [ref=e220]:
+            - generic [ref=e221]: Foretaksnr.
+            - paragraph [ref=e222]: 929 468 090
+  - contentinfo [ref=e223]:
+    - generic [ref=e224]:
+      - generic [ref=e225]:
+        - generic [ref=e226]:
+          - generic [ref=e227]:
+            - text: Tømrer
+            - text: Fjellheim
+          - generic [ref=e228]: est. MMXXIV · Mjøndalen
+        - generic [ref=e229]:
+          - generic [ref=e230]: Besøk
+          - paragraph [ref=e231]:
+            - text: Papyrusveien 26
+            - text: 3050 Mjøndalen
+        - generic [ref=e232]:
+          - generic [ref=e233]: Ring
+          - link "920 42 691" [ref=e234] [cursor=pointer]:
+            - /url: tel:+4792042691
+        - generic [ref=e236]: 藤
+      - generic [ref=e237]:
+        - generic [ref=e238]: Org. 929 468 090 · © 2026 Tømrer Fjellheim AS
+        - generic [ref=e239]: Et stille håndverk.

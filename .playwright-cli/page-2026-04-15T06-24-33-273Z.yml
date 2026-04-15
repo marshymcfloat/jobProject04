@@ -1,0 +1,602 @@
+- generic [ref=e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - generic:
+    - generic: Se
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: LOADING
+      - generic [ref=e6]: "008"
+      - generic [ref=e7]: "%"
+    - generic [ref=e8]: TØMRER_FJELLHEIM_AS
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - generic [ref=e11]: H
+        - generic [ref=e12]: "7"
+        - generic [ref=e13]: A
+        - generic [ref=e14]: "9"
+        - generic [ref=e15]: "0"
+        - generic [ref=e16]: Æ
+        - generic [ref=e17]: Z
+        - generic [ref=e18]: T
+        - generic [ref=e19]: Z
+      - generic [ref=e20]:
+        - generic [ref=e21]: TØMRER AS
+        - generic [ref=e22]: N 59°45′ · E 10°00′
+        - generic [ref=e23]: MJØNDALEN — NORGE
+    - generic [ref=e24]: ESTABLISHED MMXXIV
+    - generic [ref=e25]: v / 1.0
+  - banner [ref=e26]:
+    - generic [ref=e27]:
+      - button "Til toppen" [ref=e28] [cursor=pointer]:
+        - img "TF" [ref=e29]
+        - generic [ref=e30]:
+          - generic [ref=e31]: TØMRER
+          - generic [ref=e32]: FJELLHEIM / AS
+      - navigation [ref=e33]:
+        - button "01 / ARBEID" [ref=e35] [cursor=pointer]:
+          - generic [ref=e36]: 01 / ARBEID
+          - img [ref=e37]
+        - button "02 / HÅNDVERKET" [ref=e39] [cursor=pointer]
+        - button "03 / OMRÅDE" [ref=e40] [cursor=pointer]
+        - button "04 / KONTAKT" [ref=e41] [cursor=pointer]
+      - link "Direkte 920 42 691" [ref=e43] [cursor=pointer]:
+        - /url: tel:+4792042691
+        - generic [ref=e44]: Direkte
+        - generic [ref=e45]: 920 42 691
+  - generic:
+    - button "ARBEID"
+    - button "HÅNDVERKET"
+    - button "OMRÅDE"
+    - button "KONTAKT"
+    - link "✦ 920 42 691":
+      - /url: tel:+4792042691
+  - main [ref=e46]:
+    - generic [ref=e47]:
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]: "[ N 59°45′ · E 10°00′ ]"
+          - generic [ref=e54]: MJØNDALEN — NORGE
+        - generic [ref=e55]:
+          - generic [ref=e56]: ESTABLISHED
+          - generic [ref=e57]: MMXXIV
+      - generic [ref=e58]:
+        - generic [ref=e60]: TØMRER
+        - generic [ref=e62]: FJELLHEIM
+      - generic [ref=e65]: ET RÅTT HÅNDVERK
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - generic [ref=e69]: 01 / MANIFEST
+          - paragraph [ref=e70]: Vi bygger med tre slik det alltid er blitt bygd — med hendene, med tiden, og uten snarveier.
+        - link "Ring verkstedet →" [ref=e72] [cursor=pointer]:
+          - /url: tel:+4792042691
+          - generic [ref=e73]: Ring verkstedet
+          - generic [ref=e74]: →
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - generic [ref=e79]: TØMRER FJELLHEIM
+            - generic [ref=e80]: ✦
+          - generic [ref=e81]:
+            - generic [ref=e82]: EST · MMXXIV
+            - generic [ref=e83]: ✦
+          - generic [ref=e84]:
+            - generic [ref=e85]: MJØNDALEN / NORGE
+            - generic [ref=e86]: ✦
+          - generic [ref=e87]:
+            - generic [ref=e88]: ORG · 929 468 090
+            - generic [ref=e89]: ✦
+          - generic [ref=e90]:
+            - generic [ref=e91]: N 59°45′ E 10°00′
+            - generic [ref=e92]: ✦
+          - generic [ref=e93]:
+            - generic [ref=e94]: TEL · +47 920 42 691
+            - generic [ref=e95]: ✦
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - generic [ref=e98]: TØMRER FJELLHEIM
+            - generic [ref=e99]: ✦
+          - generic [ref=e100]:
+            - generic [ref=e101]: EST · MMXXIV
+            - generic [ref=e102]: ✦
+          - generic [ref=e103]:
+            - generic [ref=e104]: MJØNDALEN / NORGE
+            - generic [ref=e105]: ✦
+          - generic [ref=e106]:
+            - generic [ref=e107]: ORG · 929 468 090
+            - generic [ref=e108]: ✦
+          - generic [ref=e109]:
+            - generic [ref=e110]: N 59°45′ E 10°00′
+            - generic [ref=e111]: ✦
+          - generic [ref=e112]:
+            - generic [ref=e113]: TEL · +47 920 42 691
+            - generic [ref=e114]: ✦
+    - generic [ref=e115]:
+      - generic [ref=e117]:
+        - generic [ref=e118]:
+          - generic [ref=e119]:
+            - text: TØMRERARBEID
+            - generic [ref=e120]: ✦
+          - generic [ref=e121]:
+            - text: NYBYGG
+            - generic [ref=e122]: ✦
+          - generic [ref=e123]:
+            - text: REHABILITERING
+            - generic [ref=e124]: ✦
+          - generic [ref=e125]:
+            - text: DØRER OG VINDUER
+            - generic [ref=e126]: ✦
+          - generic [ref=e127]:
+            - text: ISOLASJON OG KLEDNING
+            - generic [ref=e128]: ✦
+          - generic [ref=e129]:
+            - text: VEDLIKEHOLD
+            - generic [ref=e130]: ✦
+        - generic [ref=e131]:
+          - generic [ref=e132]:
+            - text: TØMRERARBEID
+            - generic [ref=e133]: ✦
+          - generic [ref=e134]:
+            - text: NYBYGG
+            - generic [ref=e135]: ✦
+          - generic [ref=e136]:
+            - text: REHABILITERING
+            - generic [ref=e137]: ✦
+          - generic [ref=e138]:
+            - text: DØRER OG VINDUER
+            - generic [ref=e139]: ✦
+          - generic [ref=e140]:
+            - text: ISOLASJON OG KLEDNING
+            - generic [ref=e141]: ✦
+          - generic [ref=e142]:
+            - text: VEDLIKEHOLD
+            - generic [ref=e143]: ✦
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - generic [ref=e148]: "01"
+            - generic [ref=e149]: —
+            - generic [ref=e150]: TØMRERARBEID
+          - generic [ref=e151]:
+            - generic [ref=e152]: "02"
+            - generic [ref=e153]: —
+            - generic [ref=e154]: NYBYGG
+          - generic [ref=e155]:
+            - generic [ref=e156]: "03"
+            - generic [ref=e157]: —
+            - generic [ref=e158]: REHABILITERING
+          - generic [ref=e159]:
+            - generic [ref=e160]: "04"
+            - generic [ref=e161]: —
+            - generic [ref=e162]: DØRER OG VINDUER
+          - generic [ref=e163]:
+            - generic [ref=e164]: "05"
+            - generic [ref=e165]: —
+            - generic [ref=e166]: ISOLASJON OG KLEDNING
+          - generic [ref=e167]:
+            - generic [ref=e168]: "06"
+            - generic [ref=e169]: —
+            - generic [ref=e170]: VEDLIKEHOLD
+        - generic [ref=e171]:
+          - generic [ref=e172]:
+            - generic [ref=e173]: "01"
+            - generic [ref=e174]: —
+            - generic [ref=e175]: TØMRERARBEID
+          - generic [ref=e176]:
+            - generic [ref=e177]: "02"
+            - generic [ref=e178]: —
+            - generic [ref=e179]: NYBYGG
+          - generic [ref=e180]:
+            - generic [ref=e181]: "03"
+            - generic [ref=e182]: —
+            - generic [ref=e183]: REHABILITERING
+          - generic [ref=e184]:
+            - generic [ref=e185]: "04"
+            - generic [ref=e186]: —
+            - generic [ref=e187]: DØRER OG VINDUER
+          - generic [ref=e188]:
+            - generic [ref=e189]: "05"
+            - generic [ref=e190]: —
+            - generic [ref=e191]: ISOLASJON OG KLEDNING
+          - generic [ref=e192]:
+            - generic [ref=e193]: "06"
+            - generic [ref=e194]: —
+            - generic [ref=e195]: VEDLIKEHOLD
+    - generic [ref=e196]:
+      - generic [ref=e197]:
+        - generic [ref=e198]:
+          - generic [ref=e199]: § 02 / ARBEID
+          - generic [ref=e200]: SEKS DISIPLINER
+        - heading "Seks ting vi gjør — og gjør skikkelig." [level=2] [ref=e202]:
+          - text: Seks ting vi gjør —
+          - text: og gjør skikkelig.
+      - generic [ref=e205]:
+        - article [ref=e206]:
+          - generic [ref=e207]:
+            - generic [ref=e208]:
+              - generic [ref=e209]:
+                - generic [ref=e210]:
+                  - generic [ref=e211]: "01"
+                  - generic [ref=e212]: FAGET
+                - heading "TØMRERARBEID" [level=3] [ref=e213]
+                - paragraph [ref=e214]: Det klassiske tømrerfaget — slik det er blitt utført i Norge i århundrer. Vi tar arbeidet på alvor fra første kutt.
+              - list [ref=e215]:
+                - listitem [ref=e216]:
+                  - generic [ref=e217]: "01"
+                  - generic [ref=e218]: Konstruksjonsarbeid i tre
+                - listitem [ref=e219]:
+                  - generic [ref=e220]: "02"
+                  - generic [ref=e221]: Innvendig og utvendig snekkerarbeid
+                - listitem [ref=e222]:
+                  - generic [ref=e223]: "03"
+                  - generic [ref=e224]: Tilpasninger og reparasjoner
+            - generic [ref=e225]:
+              - generic [ref=e228]: "01"
+              - generic [ref=e229]:
+                - generic [ref=e230]: —
+                - generic [ref=e231]: FAGET
+              - generic [ref=e232]: 01 / 06
+        - article [ref=e233]:
+          - generic [ref=e234]:
+            - generic [ref=e235]:
+              - generic [ref=e236]:
+                - generic [ref=e237]:
+                  - generic [ref=e238]: "02"
+                  - generic [ref=e239]: FRA NULL
+                - heading "NYBYGG" [level=3] [ref=e240]
+                - paragraph [ref=e241]: Fra grunnmur til tett hus. Bindingsverk, tekking og utvendig ferdigstillelse — et råbygg som står støtt i 80 år.
+              - list [ref=e242]:
+                - listitem [ref=e243]:
+                  - generic [ref=e244]: "01"
+                  - generic [ref=e245]: Råbygg og bindingsverk
+                - listitem [ref=e246]:
+                  - generic [ref=e247]: "02"
+                  - generic [ref=e248]: Tett bygg i alle retninger
+                - listitem [ref=e249]:
+                  - generic [ref=e250]: "03"
+                  - generic [ref=e251]: Utvendig ferdigstillelse
+            - generic [ref=e252]:
+              - generic [ref=e255]: "02"
+              - generic [ref=e256]:
+                - generic [ref=e257]: —
+                - generic [ref=e258]: FRA NULL
+              - generic [ref=e259]: 02 / 06
+        - article [ref=e260]:
+          - generic [ref=e261]:
+            - generic [ref=e262]:
+              - generic [ref=e263]:
+                - generic [ref=e264]:
+                  - generic [ref=e265]: "03"
+                  - generic [ref=e266]: VARSOMHET
+                - heading "REHABILITERING" [level=3] [ref=e267]
+                - paragraph [ref=e268]: Eldre trekonstruksjoner krever andre hender. Vi lytter til bygget først, skifter det som må skiftes, og lar resten stå.
+              - list [ref=e269]:
+                - listitem [ref=e270]:
+                  - generic [ref=e271]: "01"
+                  - generic [ref=e272]: Restaurering av eldre bygg
+                - listitem [ref=e273]:
+                  - generic [ref=e274]: "02"
+                  - generic [ref=e275]: Utskifting av skadde materialer
+                - listitem [ref=e276]:
+                  - generic [ref=e277]: "03"
+                  - generic [ref=e278]: Bevaring av originalt uttrykk
+            - generic [ref=e279]:
+              - generic [ref=e282]: "03"
+              - generic [ref=e283]:
+                - generic [ref=e284]: —
+                - generic [ref=e285]: VARSOMHET
+              - generic [ref=e286]: 03 / 06
+        - article [ref=e287]:
+          - generic [ref=e288]:
+            - generic [ref=e289]:
+              - generic [ref=e290]:
+                - generic [ref=e291]:
+                  - generic [ref=e292]: "04"
+                  - generic [ref=e293]: PRESISJON
+                - heading "DØRER & VINDUER" [level=3] [ref=e294]
+                - paragraph [ref=e295]: Rene fuger, ingen drag, ingen gap. En dør skal stenge med et lavt klikk og bli stående slik i tjue år.
+              - list [ref=e296]:
+                - listitem [ref=e297]:
+                  - generic [ref=e298]: "01"
+                  - generic [ref=e299]: Montering av dører
+                - listitem [ref=e300]:
+                  - generic [ref=e301]: "02"
+                  - generic [ref=e302]: Utskifting av vinduer
+                - listitem [ref=e303]:
+                  - generic [ref=e304]: "03"
+                  - generic [ref=e305]: Presis tilpasning og finish
+            - generic [ref=e306]:
+              - generic [ref=e309]: "04"
+              - generic [ref=e310]:
+                - generic [ref=e311]: —
+                - generic [ref=e312]: PRESISJON
+              - generic [ref=e313]: 04 / 06
+        - article [ref=e314]:
+          - generic [ref=e315]:
+            - generic [ref=e316]:
+              - generic [ref=e317]:
+                - generic [ref=e318]:
+                  - generic [ref=e319]: "05"
+                  - generic [ref=e320]: SKALL
+                - heading "ISOLASJON & KLEDNING" [level=3] [ref=e321]
+                - paragraph [ref=e322]: Isolasjon som lar huset puste, men holder varmen inne. Kledning som tåler vær og vind i mange tiår.
+              - list [ref=e323]:
+                - listitem [ref=e324]:
+                  - generic [ref=e325]: "01"
+                  - generic [ref=e326]: Vegg- og gulvisolasjon
+                - listitem [ref=e327]:
+                  - generic [ref=e328]: "02"
+                  - generic [ref=e329]: Utvendig kledning
+                - listitem [ref=e330]:
+                  - generic [ref=e331]: "03"
+                  - generic [ref=e332]: Oppgradering av eldre vegger
+            - generic [ref=e333]:
+              - generic [ref=e336]: "05"
+              - generic [ref=e337]:
+                - generic [ref=e338]: —
+                - generic [ref=e339]: SKALL
+              - generic [ref=e340]: 05 / 06
+        - article [ref=e341]:
+          - generic [ref=e342]:
+            - generic [ref=e343]:
+              - generic [ref=e344]:
+                - generic [ref=e345]:
+                  - generic [ref=e346]: "06"
+                  - generic [ref=e347]: TID
+                - heading "VEDLIKEHOLD" [level=3] [ref=e348]
+                - paragraph [ref=e349]: Vedlikehold er den stille delen av faget. Et skifte her, en lasur der. Gjort riktig, er det også den viktigste.
+              - list [ref=e350]:
+                - listitem [ref=e351]:
+                  - generic [ref=e352]: "01"
+                  - generic [ref=e353]: Små reparasjoner i tide
+                - listitem [ref=e354]:
+                  - generic [ref=e355]: "02"
+                  - generic [ref=e356]: Utskifting av slitte deler
+                - listitem [ref=e357]:
+                  - generic [ref=e358]: "03"
+                  - generic [ref=e359]: Årlig gjennomgang
+            - generic [ref=e360]:
+              - generic [ref=e363]: "06"
+              - generic [ref=e364]:
+                - generic [ref=e365]: —
+                - generic [ref=e366]: TID
+              - generic [ref=e367]: 06 / 06
+      - generic [ref=e368]:
+        - generic [ref=e369]: RULL HORISONTALT
+        - generic [ref=e370]: 06 / 06 DISIPLINER
+    - generic [ref=e373]:
+      - generic [ref=e375]:
+        - generic [ref=e376]:
+          - generic [ref=e381]: 01 / 03
+          - generic [ref=e382]: MATERIALET
+        - generic [ref=e383]:
+          - generic [ref=e384]:
+            - generic [ref=e385]: § 01 / HÅNDVERKET
+            - generic [ref=e386]: — MATERIALET
+          - generic [ref=e387]:
+            - heading "TRE" [level=3] [ref=e389]
+            - generic [ref=e390]:
+              - paragraph [ref=e391]: Vi velger trevirket selv.
+              - paragraph [ref=e392]: Vi sorterer det etter hvordan det skal jobbe.
+              - paragraph [ref=e393]: Et godt hus begynner på tømmerlageret.
+          - generic [ref=e394]:
+            - generic [ref=e395]: — MATERIALET
+            - generic [ref=e396]: 01 / 03
+      - generic [ref=e398]:
+        - generic [ref=e399]:
+          - generic [ref=e404]: 02 / 03
+          - generic [ref=e405]: VERKTØYET
+        - generic [ref=e406]:
+          - generic [ref=e407]:
+            - generic [ref=e408]: § 02 / HÅNDVERKET
+            - generic [ref=e409]: — VERKTØYET
+          - generic [ref=e410]:
+            - heading "HÅND" [level=3] [ref=e412]
+            - generic [ref=e413]:
+              - paragraph [ref=e414]: Maskiner der det må.
+              - paragraph [ref=e415]: Hender der det teller.
+              - paragraph [ref=e416]: Finishen avgjøres av millimeteret ingen ser.
+          - generic [ref=e417]:
+            - generic [ref=e418]: — VERKTØYET
+            - generic [ref=e419]: 02 / 03
+      - generic [ref=e421]:
+        - generic [ref=e422]:
+          - generic [ref=e427]: 03 / 03
+          - generic [ref=e428]: TIDEN
+        - generic [ref=e429]:
+          - generic [ref=e430]:
+            - generic [ref=e431]: § 03 / HÅNDVERKET
+            - generic [ref=e432]: — TIDEN
+          - generic [ref=e433]:
+            - heading "TID" [level=3] [ref=e435]
+            - generic [ref=e436]:
+              - paragraph [ref=e437]: Vi stresser ikke.
+              - paragraph [ref=e438]: Vi gjør det ferdig riktig, eller vi gjør det to ganger.
+              - paragraph [ref=e439]: Tid er materialet vi bruker mest av.
+          - generic [ref=e440]:
+            - generic [ref=e441]: — TIDEN
+            - generic [ref=e442]: 03 / 03
+      - generic [ref=e445]: RULL FOR MANIFEST
+    - generic [ref=e452]:
+      - generic [ref=e453]:
+        - generic [ref=e454]:
+          - generic [ref=e455]: § 04 / OMRÅDE
+          - generic [ref=e456]: TRE STEDER
+        - heading "Vi holder det stramt. Kort vei til jobben." [level=2] [ref=e458]:
+          - text: Vi holder det stramt.
+          - text: Kort vei til jobben.
+      - generic [ref=e459]:
+        - generic [ref=e460]:
+          - generic [ref=e461]: "01"
+          - heading "MJØNDALEN" [level=3] [ref=e463]
+          - generic [ref=e464]: — HJEMSTED
+          - generic [ref=e465]: 00 km
+        - generic [ref=e466]:
+          - generic [ref=e467]: "02"
+          - heading "DRAMMEN" [level=3] [ref=e469]
+          - generic [ref=e470]: — HOVEDOMRÅDE
+          - generic [ref=e471]: 09 km
+        - generic [ref=e472]:
+          - generic [ref=e473]: "03"
+          - heading "BUSKERUD" [level=3] [ref=e475]
+          - generic [ref=e476]: — ETTER AVTALE
+          - generic [ref=e477]: VAR.
+      - generic [ref=e478]:
+        - generic [ref=e479]:
+          - generic [ref=e480]: § 04.1 / RÆKKEVIDDE
+          - generic [ref=e481]: ≤ 20 KM
+          - generic [ref=e482]: FRA VERKSTEDET TIL BYGGET
+          - generic [ref=e483]:
+            - generic [ref=e484]: — HVORFOR
+            - paragraph [ref=e485]: Nedslagsfeltet er stramt med vilje. Kort vei til bygget betyr mer tid på arbeidet, mindre tid i bilen — og et bedre resultat i den andre enden.
+          - generic [ref=e486]:
+            - generic [ref=e487]:
+              - generic [ref=e488]: — REISETID
+              - generic [ref=e489]: ~20
+            - generic [ref=e490]:
+              - generic [ref=e491]: — RESPONS
+              - generic [ref=e492]: 24 T
+            - generic [ref=e493]:
+              - generic [ref=e494]: — ÅR ETABL.
+              - generic [ref=e495]: "'24"
+        - generic [ref=e497]:
+          - generic [ref=e498]:
+            - generic [ref=e499]: "[ FIG. 01 ] SERVICE RADIUS"
+            - generic [ref=e500]: N 59°45′ · E 10°00′
+          - generic [ref=e501]:
+            - generic [ref=e502]: VERKSTEDET — MJØNDALEN
+            - generic [ref=e503]: "SCALE 1 : VARIABLE"
+          - img [ref=e504]:
+            - generic [ref=e512]:
+              - generic [ref=e513]: "05"
+              - generic [ref=e514]: "10"
+              - generic [ref=e515]: "15"
+              - generic [ref=e516]: 20 KM
+            - generic [ref=e517]:
+              - generic [ref=e518]: "N"
+              - generic [ref=e519]: S
+              - generic [ref=e520]: Ø
+              - generic [ref=e521]: V
+            - generic [ref=e522]:
+              - generic [ref=e524]: BUSKERUD
+              - generic [ref=e525]: YTRE SONE
+            - generic [ref=e526]:
+              - generic [ref=e530]: DRAMMEN
+              - generic [ref=e531]: 09 KM
+            - generic [ref=e532]:
+              - generic [ref=e536]: MJØNDALEN
+              - generic [ref=e537]: VERKSTEDET · 00
+      - generic [ref=e538]:
+        - generic [ref=e539]:
+          - generic [ref=e540]: MAN—FRE / 07:00 — 16:00
+          - generic [ref=e541]: ✦
+          - generic [ref=e542]: BEFARING ETTER AVTALE
+          - generic [ref=e543]: ✦
+          - generic [ref=e544]: DRAMMEN · MJØNDALEN · BUSKERUD
+        - button "Book en befaring →" [ref=e545] [cursor=pointer]:
+          - generic [ref=e546]: Book en befaring
+          - generic [ref=e547]: →
+    - generic [ref=e549]:
+      - generic [ref=e550]:
+        - generic [ref=e551]:
+          - generic [ref=e552]: § 05 / KONTAKT
+          - generic [ref=e553]: ÅPEN DØR
+        - heading "Ring oss. Skriv oss. Vi tar alltid samtalen." [level=2] [ref=e555]:
+          - text: Ring oss. Skriv oss.
+          - text: Vi tar alltid samtalen.
+      - generic [ref=e556]:
+        - link "9 2 0 4 2 6 9 1" [ref=e557] [cursor=pointer]:
+          - /url: tel:+4792042691
+          - generic [ref=e558]:
+            - generic [ref=e560]: "9"
+            - generic [ref=e562]: "2"
+            - generic [ref=e564]: "0"
+            - generic [ref=e568]: "4"
+            - generic [ref=e570]: "2"
+            - generic [ref=e574]: "6"
+            - generic [ref=e576]: "9"
+            - generic [ref=e578]: "1"
+        - generic [ref=e579]:
+          - generic [ref=e580]: — DIREKTE LINJE / 24 / 7
+          - generic [ref=e581]: TRYKK FOR Å RINGE
+      - generic [ref=e582]:
+        - generic [ref=e583]:
+          - generic [ref=e584]: / ELLER SKRIV ET PAR LINJER
+          - generic [ref=e585]:
+            - generic [ref=e586]:
+              - generic [ref=e587]:
+                - generic [ref=e588]: 01 / HENVENDELSE
+                - generic [ref=e589]: NØDVENDIG
+              - button "VELG TYPE OPPDRAG" [ref=e590] [cursor=pointer]:
+                - generic [ref=e591]: VELG TYPE OPPDRAG
+                - img [ref=e592]
+            - generic [ref=e594]:
+              - generic [ref=e595]:
+                - generic [ref=e596]: 02 / NAVN
+                - generic [ref=e597]: NØDVENDIG
+              - textbox "DITT FULLE NAVN" [ref=e598]
+            - generic [ref=e599]:
+              - generic [ref=e600]:
+                - generic [ref=e601]: 03 / TELEFON
+                - generic [ref=e602]: NØDVENDIG
+              - textbox "+47 ___ __ ___" [ref=e603]
+            - generic [ref=e604]:
+              - generic [ref=e605]:
+                - generic [ref=e606]: 04 / BESKRIVELSE
+                - generic [ref=e607]: VALGFRITT
+              - textbox "HVA KAN VI HJELPE MED" [ref=e608]
+            - generic [ref=e609]:
+              - generic [ref=e610]: — VI SVARER PÅ HVERDAGER
+              - button "Send forespørsel →" [ref=e611] [cursor=pointer]:
+                - generic [ref=e612]: Send forespørsel
+                - generic [ref=e613]: →
+        - generic [ref=e615]:
+          - generic [ref=e616]:
+            - generic [ref=e617]: — VERKSTEDET
+            - paragraph [ref=e618]:
+              - text: Papyrusveien 26
+              - text: 3050 Mjøndalen
+          - generic [ref=e619]:
+            - generic [ref=e620]: — ÅPNINGSTID
+            - paragraph [ref=e621]:
+              - text: MAN—FRE
+              - text: 07:00 — 16:00
+          - generic [ref=e622]:
+            - generic [ref=e623]: — FORETAK
+            - paragraph [ref=e624]:
+              - text: ORG NR
+              - text: 929 468 090
+              - generic [ref=e625]: MVA REGISTRERT
+              - generic [ref=e626]: EST MMXXIV
+  - contentinfo [ref=e627]:
+    - generic [ref=e629]:
+      - generic [ref=e630]:
+        - generic [ref=e633]: TØMRER / FJELLHEIM AS
+        - paragraph [ref=e634]: Et tømrerverksted i Mjøndalen. Vi tar oppdrag i Drammen og omegn. Nybygg, rehabilitering og vedlikehold.
+      - generic [ref=e635]:
+        - generic [ref=e636]: — BESØK
+        - paragraph [ref=e637]:
+          - text: Papyrusveien 26
+          - text: 3050 Mjøndalen
+          - text: Norge
+      - generic [ref=e638]:
+        - generic [ref=e639]: — RING
+        - link "920 42 691" [ref=e640] [cursor=pointer]:
+          - /url: tel:+4792042691
+        - generic [ref=e641]: MAN-FRE 07-16
+      - generic [ref=e642]:
+        - generic [ref=e643]: — NAVIGER
+        - generic [ref=e644]:
+          - button "→ Arbeid" [ref=e645] [cursor=pointer]
+          - button "→ Håndverket" [ref=e646] [cursor=pointer]
+          - button "→ Område" [ref=e647] [cursor=pointer]
+          - button "→ Kontakt" [ref=e648] [cursor=pointer]
+    - generic [ref=e649]:
+      - generic:
+        - generic: FJELLHEIM
+        - generic: ✦
+        - generic: TØMRER
+    - generic [ref=e651]:
+      - generic [ref=e652]: © 2026 TØMRER FJELLHEIM AS / ORG 929 468 090
+      - generic [ref=e653]: EST MMXXIV — MJØNDALEN

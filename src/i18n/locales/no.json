@@ -1,0 +1,342 @@
+{
+  "common": {
+    "required": "NØDVENDIG",
+    "optional": "VALGFRITT",
+    "callWorkshop": "Ring verkstedet",
+    "call": "Ring",
+    "send": "Send",
+    "choose": "Velg",
+    "open": "Åpne",
+    "top": "Topp",
+    "contact": "Kontakt"
+  },
+  "nav": {
+    "toTop": "Til toppen",
+    "menu": "Meny",
+    "direct": "Direkte",
+    "work": "ARBEID",
+    "craft": "HÅNDVERKET",
+    "area": "OMRÅDE",
+    "contact": "KONTAKT",
+    "workLabel": "01 / ARBEID",
+    "craftLabel": "02 / HÅNDVERKET",
+    "areaLabel": "03 / OMRÅDE",
+    "contactLabel": "04 / KONTAKT",
+    "sixDisciplines": "— SEKS DISIPLINER",
+    "chooseDiscipline": "VELG EN DISIPLIN",
+    "seeAllServices": "Se alle tjenester"
+  },
+  "loader": {
+    "loading": "LOADING",
+    "tomrerAs": "TØMRER AS",
+    "mjondalenNorge": "MJØNDALEN — NORGE",
+    "established": "ESTABLISHED MMXXIV"
+  },
+  "hero": {
+    "coords": "[ N 59°45′ · E 10°00′ ]",
+    "mjondalenNorge": "MJØNDALEN — NORGE",
+    "established": "ESTABLISHED",
+    "year": "MMXXIV",
+    "sideLabel": "ET RÅTT HÅNDVERK",
+    "mobileEst": "EST MMXXIV · MJØNDALEN",
+    "callWorkshop": "Ring verkstedet",
+    "manifestLabel": "01 / MANIFEST",
+    "manifestBody": "Vi bygger med tre slik det alltid er blitt bygd — med hendene, med tiden, og uten snarveier.",
+    "rullSakte": "Rull sakte",
+    "ticker": {
+      "brand": "TØMRER FJELLHEIM",
+      "est": "EST · MMXXIV",
+      "location": "MJØNDALEN / NORGE",
+      "org": "ORG · 929 468 090",
+      "coords": "N 59°45′ E 10°00′",
+      "tel": "TEL · +47 920 42 691"
+    }
+  },
+  "services": {
+    "sectionLabel": "§ 02 / ARBEID",
+    "subLabel": "SEKS DISIPLINER",
+    "headingLine1": "Seks ting vi gjør —",
+    "headingLine2": "og gjør skikkelig.",
+    "scrollHint": "RULL HORISONTALT",
+    "progress": "06 / 06 DISIPLINER",
+    "items": {
+      "tomrerarbeid": {
+        "title": "TØMRER\u00ADARBEID",
+        "cleanTitle": "TØMRERARBEID",
+        "tag": "FAGET",
+        "body": "Det klassiske tømrerfaget — slik det er blitt utført i Norge i århundrer. Vi tar arbeidet på alvor fra første kutt.",
+        "lines": [
+          "Konstruksjonsarbeid i tre",
+          "Innvendig og utvendig snekkerarbeid",
+          "Tilpasninger og reparasjoner"
+        ]
+      },
+      "nybygg": {
+        "title": "NYBYGG",
+        "cleanTitle": "NYBYGG",
+        "tag": "FRA NULL",
+        "body": "Fra grunnmur til tett hus. Bindingsverk, tekking og utvendig ferdigstillelse — et råbygg som står støtt i 80 år.",
+        "lines": [
+          "Råbygg og bindingsverk",
+          "Tett bygg i alle retninger",
+          "Utvendig ferdigstillelse"
+        ]
+      },
+      "rehabilitering": {
+        "title": "REHAB\u00ADILITERING",
+        "cleanTitle": "REHABILITERING",
+        "tag": "VARSOMHET",
+        "body": "Eldre trekonstruksjoner krever andre hender. Vi lytter til bygget først, skifter det som må skiftes, og lar resten stå.",
+        "lines": [
+          "Restaurering av eldre bygg",
+          "Utskifting av skadde materialer",
+          "Bevaring av originalt uttrykk"
+        ]
+      },
+      "doerer-vinduer": {
+        "title": "DØRER &\u00A0VINDUER",
+        "cleanTitle": "DØRER & VINDUER",
+        "tag": "PRESISJON",
+        "body": "Rene fuger, ingen drag, ingen gap. En dør skal stenge med et lavt klikk og bli stående slik i tjue år.",
+        "lines": [
+          "Montering av dører",
+          "Utskifting av vinduer",
+          "Presis tilpasning og finish"
+        ]
+      },
+      "isolasjon-kledning": {
+        "title": "ISOLASJON &\u00A0KLEDNING",
+        "cleanTitle": "ISOLASJON & KLEDNING",
+        "tag": "SKALL",
+        "body": "Isolasjon som lar huset puste, men holder varmen inne. Kledning som tåler vær og vind i mange tiår.",
+        "lines": [
+          "Vegg- og gulvisolasjon",
+          "Utvendig kledning",
+          "Oppgradering av eldre vegger"
+        ]
+      },
+      "vedlikehold": {
+        "title": "VEDLIKE\u00ADHOLD",
+        "cleanTitle": "VEDLIKEHOLD",
+        "tag": "TID",
+        "body": "Vedlikehold er den stille delen av faget. Et skifte her, en lasur der. Gjort riktig, er det også den viktigste.",
+        "lines": [
+          "Små reparasjoner i tide",
+          "Utskifting av slitte deler",
+          "Årlig gjennomgang"
+        ]
+      },
+      "annet": {
+        "cleanTitle": "ANNET / RÅD"
+      }
+    }
+  },
+  "marquee": {
+    "items": [
+      "TØMRERARBEID",
+      "NYBYGG",
+      "REHABILITERING",
+      "DØRER OG VINDUER",
+      "ISOLASJON OG KLEDNING",
+      "VEDLIKEHOLD"
+    ]
+  },
+  "about": {
+    "craftLabel": "HÅNDVERKET",
+    "scrollHint": "RULL FOR MANIFEST",
+    "beats": {
+      "material": {
+        "num": "§ 01",
+        "label": "MATERIALET",
+        "word": "TRE",
+        "lines": [
+          "Vi velger trevirket selv.",
+          "Vi sorterer det etter hvordan det skal jobbe.",
+          "Et godt hus begynner på tømmerlageret."
+        ]
+      },
+      "tool": {
+        "num": "§ 02",
+        "label": "VERKTØYET",
+        "word": "HÅND",
+        "lines": [
+          "Maskiner der det må.",
+          "Hender der det teller.",
+          "Finishen avgjøres av millimeteret ingen ser."
+        ]
+      },
+      "time": {
+        "num": "§ 03",
+        "label": "TIDEN",
+        "word": "TID",
+        "lines": [
+          "Vi stresser ikke.",
+          "Vi gjør det ferdig riktig, eller vi gjør det to ganger.",
+          "Tid er materialet vi bruker mest av."
+        ]
+      }
+    }
+  },
+  "area": {
+    "sectionLabel": "§ 04 / OMRÅDE",
+    "subLabel": "TRE STEDER",
+    "headingLine1": "Vi holder det stramt.",
+    "headingLine2": "Kort vei til jobben.",
+    "places": {
+      "mjondalen": {
+        "name": "MJØNDALEN",
+        "note": "HJEMSTED",
+        "dist": "00 km"
+      },
+      "drammen": {
+        "name": "DRAMMEN",
+        "note": "HOVEDOMRÅDE",
+        "dist": "09 km"
+      },
+      "buskerud": {
+        "name": "BUSKERUD",
+        "note": "ETTER AVTALE",
+        "dist": "VAR."
+      }
+    },
+    "rangeLabel": "§ 04.1 / RÆKKEVIDDE",
+    "rangeValue": "≤ 20 KM",
+    "rangeSub": "FRA VERKSTEDET TIL BYGGET",
+    "whyLabel": "— HVORFOR",
+    "whyBody1": "Nedslagsfeltet er stramt med vilje. Kort vei til bygget betyr mer tid på arbeidet, mindre tid i bilen — ",
+    "whyBody2": "og et bedre resultat i den andre enden.",
+    "stats": {
+      "travelLabel": "REISETID",
+      "travelValue": "~20",
+      "responseLabel": "RESPONS",
+      "responseValue": "24 T",
+      "estLabel": "ÅR ETABL.",
+      "estValue": "'24"
+    },
+    "openHours": "MAN—FRE / 07:00 — 16:00",
+    "inspection": "BEFARING ETTER AVTALE",
+    "placesSlug": "DRAMMEN · MJØNDALEN · BUSKERUD",
+    "openShort": "ÅPEN MAN—FRE / 07—16",
+    "bookInspection": "Book en befaring",
+    "radar": {
+      "figLabel": "FIG. 01 / RADIUS · KM",
+      "coords": "N 59°45′ · E 10°00′",
+      "workshopLabel": "VERKSTEDET — MJØNDALEN",
+      "scale": "SCALE 1 : VARIABLE",
+      "buskerud": "BUSKERUD",
+      "buskerudZone": "YTRE SONE",
+      "drammen": "DRAMMEN",
+      "drammenDist": "09 KM",
+      "mjondalen": "MJØNDALEN",
+      "workshopId": "VERKSTEDET · 00"
+    }
+  },
+  "contact": {
+    "sectionLabel": "§ 05 / KONTAKT",
+    "subLabel": "ÅPEN DØR",
+    "headingLine1": "Ring oss. Skriv oss.",
+    "headingLine2": "Vi tar alltid samtalen.",
+    "directLine": "— DIREKTE LINJE / 24 / 7",
+    "pressToCall": "TRYKK FOR Å RINGE",
+    "orWrite": "/ ELLER SKRIV ET PAR LINJER",
+    "received": "MOTTATT",
+    "thankYouLine1": "Takk for",
+    "thankYouLine2": "henvendelsen.",
+    "confirmBody": "Vi tar kontakt så snart vi er tilbake fra bygget.",
+    "fields": {
+      "inquiryLabel": "01 / HENVENDELSE",
+      "inquiryPlaceholder": "VELG TYPE OPPDRAG",
+      "nameLabel": "02 / NAVN",
+      "namePlaceholder": "DITT FULLE NAVN",
+      "phoneLabel": "03 / TELEFON",
+      "phonePlaceholder": "+47 ___ __ ___",
+      "descLabel": "04 / BESKRIVELSE",
+      "descPlaceholder": "HVA KAN VI HJELPE MED"
+    },
+    "weekdayNote": "— VI SVARER PÅ HVERDAGER",
+    "send": "Send forespørsel",
+    "selectHeader": "— VELG EN DISIPLIN",
+    "selectCount": "07 / TYPER",
+    "selectFooter": "TRYKK FOR Å VELGE",
+    "workshopLabel": "— VERKSTEDET",
+    "workshopAddr1": "Papyrusveien 26",
+    "workshopAddr2": "3050 Mjøndalen",
+    "hoursLabel": "— ÅPNINGSTID",
+    "hoursDay": "MAN—FRE",
+    "hoursTime": "07:00 — 16:00",
+    "companyLabel": "— FORETAK",
+    "companyOrg": "ORG NR",
+    "companyOrgVal": "929 468 090",
+    "companyMva": "MVA REGISTRERT",
+    "companyEst": "EST MMXXIV"
+  },
+  "gallery": {
+    "sectionLabel": "§ 03.5 / GALLERI",
+    "subLabel": "UTVALGTE PROSJEKT",
+    "headingLine1": "Noen av de",
+    "headingLine2": "siste prosjektene.",
+    "progress": "08 / 08 BILDER",
+    "scrollHint": "KLIKK FOR Å FORSTØRRE",
+    "captions": {
+      "interior": "Lysfylt interiør — tømrede vinduer",
+      "beams": "Takbjelker i ubehandlet furu",
+      "spiral": "Spiraltrapp — håndlagde trinn",
+      "stairsAbove": "Trappehus — flernivå konstruksjon",
+      "framing": "Bindingsverk — råbygg",
+      "renovation": "Rehabilitering — eldre bolig",
+      "mountain": "Eldre tømmerhus i fjellet",
+      "modern": "Moderne trekledd bolig"
+    },
+    "lightbox": {
+      "close": "Lukk",
+      "prev": "Forrige",
+      "next": "Neste",
+      "of": "av"
+    }
+  },
+  "map": {
+    "sectionLabel": "§ 06 / LOKASJON",
+    "subLabel": "VERKSTEDET",
+    "headingLine1": "Kom innom —",
+    "headingLine2": "etter avtale.",
+    "figLabel": "FIG. 02 / MAP",
+    "coords": "N 59°45′ · E 10°00′",
+    "workshopPin": "VERKSTEDET · PAPYRUSVEIEN 26",
+    "driveHere": "KJØR HIT",
+    "openExternal": "Åpne i Google Maps"
+  },
+  "notFound": {
+    "code": "404",
+    "label": "— FEIL / IKKE FUNNET",
+    "headingLine1": "Denne siden",
+    "headingLine2": "finnes ikke.",
+    "body": "Du har truffet en rute som ikke eksisterer. Gå tilbake til forsiden, eller ring oss direkte hvis du leter etter noe spesifikt.",
+    "backHome": "Tilbake til forsiden",
+    "coords": "ROUTE / 404"
+  },
+  "seo": {
+    "indexTitle": "Tømrer Fjellheim — Tømrerarbeid i Drammen og omegn",
+    "indexDesc": "Tømrer Fjellheim AS utfører tømrerarbeid, nybygg, rehabilitering og vedlikehold i Drammen og omegn. Basert i Mjøndalen. Ring 920 42 691.",
+    "notFoundTitle": "404 — Siden finnes ikke",
+    "notFoundDesc": "Denne siden finnes ikke. Gå tilbake til forsiden."
+  },
+  "footer": {
+    "brand": "TØMRER / FJELLHEIM AS",
+    "tagline": "Et tømrerverksted i Mjøndalen. Vi tar oppdrag i Drammen og omegn. Nybygg, rehabilitering og vedlikehold.",
+    "visitLabel": "— BESØK",
+    "addr1": "Papyrusveien 26",
+    "addr2": "3050 Mjøndalen",
+    "country": "Norge",
+    "callLabel": "— RING",
+    "hours": "MAN-FRE 07-16",
+    "navLabel": "— NAVIGER",
+    "links": {
+      "work": "Arbeid",
+      "craft": "Håndverket",
+      "area": "Område",
+      "contact": "Kontakt"
+    },
+    "rights": "© {{year}} TØMRER FJELLHEIM AS / ORG 929 468 090",
+    "estMjondalen": "EST MMXXIV — MJØNDALEN"
+  }
+}
