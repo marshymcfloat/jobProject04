@@ -1,16 +1,38 @@
-// Update this page (the content is just a fallback if you fail to update the page)
+import { useState, useCallback } from "react";
+import Loader from "@/components/Loader";
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Marquee from "@/components/Marquee";
+import Services from "@/components/Services";
+import About from "@/components/About";
+import ServiceArea from "@/components/ServiceArea";
+import Contact from "@/components/Contact";
+import Footer from "@/components/Footer";
+import CustomCursor from "@/components/CustomCursor";
 
-// IMPORTANT: Fully REPLACE this with your own code
-const PlaceholderIndex = () => {
-  // PLACEHOLDER: Replace this entire return statement with the user's app.
-  // The inline background color is intentionally not part of the design system.
+const Index = () => {
+  const [loaded, setLoaded] = useState(false);
+
+  const handleLoaderComplete = useCallback(() => {
+    setLoaded(true);
+  }, []);
+
   return (
-    <div className="flex min-h-screen items-center justify-center" style={{ backgroundColor: '#fcfbf8' }}>
-      <img data-lovable-blank-page-placeholder="REMOVE_THIS" src="/placeholder.svg" alt="Your app will live here!" />
-    </div>
+    <>
+      <CustomCursor />
+      {!loaded && <Loader onComplete={handleLoaderComplete} />}
+      <Header />
+      <main>
+        <Hero />
+        <Marquee />
+        <Services />
+        <About />
+        <ServiceArea />
+        <Contact />
+      </main>
+      <Footer />
+    </>
   );
 };
-
-const Index = PlaceholderIndex;
 
 export default Index;
